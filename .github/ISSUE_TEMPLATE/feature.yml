@@ -1,0 +1,13 @@
+name: Feature or provider request
+description: A helper, CLI command, data field or provider you'd like to see
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Your use case

@@ -1,0 +1,74 @@
+{
+  "name": "llm-prices",
+  "version": "0.1.0",
+  "description": "Daily-updated LLM API prices, context windows and specs (JSON + CSV) with a tiny zero-dependency TypeScript cost calculator: estimateCost(), cheapest(), compare().",
+  "keywords": [
+    "llm",
+    "llm-pricing",
+    "token-cost",
+    "cost-calculator",
+    "ai-models",
+    "context-window",
+    "gpt",
+    "claude",
+    "gemini",
+    "grok",
+    "deepseek",
+    "openrouter",
+    "dataset"
+  ],
+  "homepage": "https://aimodels.apphelp.net",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/onlylhf/llm-prices.git"
+  },
+  "bugs": {
+    "url": "https://github.com/onlylhf/llm-prices/issues"
+  },
+  "license": "MIT",
+  "author": "AppHelp (https://apphelp.net)",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    },
+    "./data/models.json": "./data/models.json",
+    "./data/models.csv": "./data/models.csv",
+    "./data/changelog.json": "./data/changelog.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "llm-prices": "dist/esm/cli.js"
+  },
+  "files": [
+    "dist",
+    "data",
+    "DATA_LICENSE.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "refresh": "node scripts/refresh.mjs",
+    "generate": "node scripts/generate.mjs",
+    "build": "node scripts/generate.mjs && node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test",
+    "prepare": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "private": true
+}
