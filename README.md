@@ -167,6 +167,8 @@ Ranked by a typical 3:1 input:output mix. Full rankings by use case: [cheapest m
 - 2026-11-28 · [DeepSeek V4 Flash Vision Exp](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-vision-exp) output: $1.32 → $0.647 / 1M
 - 2026-11-28 · [DeepSeek V4 Flash Vision Exp](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-vision-exp) cached input: $0.028 → $0.0069 / 1M
 - 2026-11-28 · [DeepSeek V4 Flash Vision Exp](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-vision-exp) max output: 393K → 262K
+- 2026-11-28 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) input: $0.451 → $0.421 / 1M
+- 2026-11-28 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) output: $1.52 → $1.55 / 1M
 - 2026-11-28 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) input: $0.462 → $0.451 / 1M
 - 2026-11-28 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) input: $0.888 → $0.462 / 1M
 - 2026-11-28 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) output: $1.51 → $1.52 / 1M
@@ -180,9 +182,7 @@ Ranked by a typical 3:1 input:output mix. Full rankings by use case: [cheapest m
 - 2026-11-28 · [DeepSeek V4.1 Flash 1017](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) input: $0.3 → $0.15 / 1M
 - 2026-11-28 · [DeepSeek V4.1 Flash 1017](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) output: $1.20 → $0.6 / 1M
 - 2026-11-28 · [DeepSeek V4.1 Flash 1017](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) cached input: $0.006 → $0.003 / 1M
-- 2026-11-28 · [Gemma 3 27B](https://aimodels.apphelp.net/en/models/google-gemma-3-27b-it) output: $0.45 → $0.16 / 1M
-- 2026-11-28 · [Gemma 3 27B](https://aimodels.apphelp.net/en/models/google-gemma-3-27b-it) cached input: $0.04 → — / 1M
-- … and 107 more in [`data/changelog.json`](data/changelog.json)
+- … and 109 more in [`data/changelog.json`](data/changelog.json)
 <!-- auto:changes:end -->
 
 Subscribe to price changes and new models: [RSS feed](https://aimodels.apphelp.net/feed.xml) or ⭐ star / 👀 watch this repo.

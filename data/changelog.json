@@ -45,6 +45,22 @@
    "type": "price",
    "id": "deepseek/deepseek-v4-pro",
    "field": "input",
+   "from": 0.4514,
+   "to": 0.421
+  },
+  {
+   "date": "2026-11-28",
+   "type": "price",
+   "id": "deepseek/deepseek-v4-pro",
+   "field": "output",
+   "from": 1.5227,
+   "to": 1.5509
+  },
+  {
+   "date": "2026-11-28",
+   "type": "price",
+   "id": "deepseek/deepseek-v4-pro",
+   "field": "input",
    "from": 0.4615,
    "to": 0.4514
   },

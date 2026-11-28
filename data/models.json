@@ -3282,8 +3282,8 @@
    "released": "2026-04-24",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.4514,
-   "output": 1.5227,
+   "input": 0.421,
+   "output": 1.5509,
    "cacheRead": 0.23,
    "image": null,
    "inputModalities": [
