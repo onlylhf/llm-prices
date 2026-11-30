@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "models": [
   {
    "id": "xiaomi/mimo-v2.6-flash-mopd",
@@ -655,9 +655,9 @@
    "released": "2026-10-17",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.15,
-   "output": 0.6,
-   "cacheRead": 0.003,
+   "input": 0.3,
+   "output": 1.2,
+   "cacheRead": 0.006,
    "image": null,
    "inputModalities": [
     "text",
@@ -1704,9 +1704,9 @@
    "providerName": "Z.ai (Zhipu)",
    "released": "2026-08-26",
    "context": 1048576,
-   "maxOutput": 943717,
-   "input": 0.15,
-   "output": 0.5,
+   "maxOutput": 131072,
+   "input": 0.0356,
+   "output": 0.0815,
    "cacheRead": 0.03,
    "image": null,
    "inputModalities": [
@@ -2072,9 +2072,9 @@
    "released": "2026-08-11",
    "context": 1048576,
    "maxOutput": 235929,
-   "input": 0.05,
+   "input": 0.07,
    "output": 0.2,
-   "cacheRead": 0.01,
+   "cacheRead": 0.04,
    "image": null,
    "inputModalities": [
     "text"
@@ -2837,7 +2837,8 @@
    "openWeights": true,
    "intelligenceIndex": null,
    "description": "NVIDIA Nemotron 3.5 Content Safety is a compact 4B-parameter multimodal guardrail model from NVIDIA, fine-tuned from Google Gemma-3-4B. It moderates both inputs to and responses from LLMs and VLMs, accepting...",
-   "firstSeen": "2026-06-04"
+   "firstSeen": "2026-06-04",
+   "retired": "2026-11-30"
   },
   {
    "id": "qwen/qwen3.7-plus",
@@ -3282,7 +3283,7 @@
    "released": "2026-04-24",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.89,
+   "input": 0.8882,
    "output": 1.5069,
    "cacheRead": 0.2,
    "image": null,
@@ -3512,9 +3513,9 @@
    "released": "2026-04-03",
    "context": 262144,
    "maxOutput": 235929,
-   "input": 0.0675,
-   "output": 0.225,
-   "cacheRead": 0.0375,
+   "input": 0.09,
+   "output": 0.3,
+   "cacheRead": 0.05,
    "image": null,
    "inputModalities": [
     "image",
@@ -3882,9 +3883,9 @@
    "released": "2026-03-10",
    "context": 262144,
    "maxOutput": 40960,
-   "input": 0.073,
-   "output": 0.107,
-   "cacheRead": 0.066,
+   "input": 0.085,
+   "output": 0.125,
+   "cacheRead": 0.0765,
    "image": null,
    "inputModalities": [
     "text",
@@ -4603,9 +4604,9 @@
    "released": "2025-12-22",
    "context": 204800,
    "maxOutput": 131072,
-   "input": 0.6,
-   "output": 2.2,
-   "cacheRead": 0.11,
+   "input": 0.4,
+   "output": 1.75,
+   "cacheRead": 0.08,
    "image": null,
    "inputModalities": [
     "text"
