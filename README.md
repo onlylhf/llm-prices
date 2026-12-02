@@ -14,7 +14,7 @@
 
 <p align="center">
 <!-- auto:badges:start -->
-[![models](https://img.shields.io/badge/models-268-blue)](data/models.json) [![updated](https://img.shields.io/badge/data-2026--12--01-brightgreen)](data/changelog.json)
+[![models](https://img.shields.io/badge/models-269-blue)](data/models.json) [![updated](https://img.shields.io/badge/data-2026--12--02-brightgreen)](data/changelog.json)
 <!-- auto:badges:end -->
 </p>
 
@@ -23,7 +23,7 @@
 </p>
 
 <!-- auto:stats:start -->
-**268 models · 21 providers · updated 2026-12-01**
+**269 models · 21 providers · updated 2026-12-02**
 <!-- auto:stats:end -->
 
 ---
@@ -121,7 +121,7 @@ cost calculator and cheaper alternatives on [AI Model Tracker](https://aimodels.
 | [Grok 4.6](https://aimodels.apphelp.net/en/models/x-ai-grok-4-6) | xAI | $2.00 | $6.00 | $0.5 | 500K | `x-ai/grok-4.6` |
 | [Grok 4.5](https://aimodels.apphelp.net/en/models/x-ai-grok-4-5) | xAI | $2.00 | $6.00 | $0.3 | 500K | `x-ai/grok-4.5` |
 | [DeepSeek V4.1 Flash 1017](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) | DeepSeek | $0.02 | $0.2 | $0.001 | 1.05M | `deepseek/deepseek-v4.1-flash-1017` |
-| [DeepSeek V4.1 Flash](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash) | DeepSeek | $0.051 | $0.567 | $0.018 | 1.05M | `deepseek/deepseek-v4.1-flash` |
+| [DeepSeek V4.1 Flash](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash) | DeepSeek | $0.051 | $0.48 | $0.018 | 1.05M | `deepseek/deepseek-v4.1-flash` |
 | [DeepSeek V4 Flash Vision Exp](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-vision-exp) | DeepSeek | $0.216 | $0.647 | $0.0069 | 1.05M | `deepseek/deepseek-v4-flash-vision-exp` |
 | [Qwen4 Max](https://aimodels.apphelp.net/en/models/qwen-qwen4-max) | Qwen (Alibaba) | $1.43 | $4.28 | $0.0713 | 1M | `qwen/qwen4-max` |
 | [Qwen3.8 Max Prime](https://aimodels.apphelp.net/en/models/qwen-qwen3-8-max-prime) | Qwen (Alibaba) | $4.00 | $12.00 | $0.5 | 1M | `qwen/qwen3.8-max-prime` |
@@ -135,9 +135,9 @@ cost calculator and cheaper alternatives on [AI Model Tracker](https://aimodels.
 | [Kimi K3.1 Pro](https://aimodels.apphelp.net/en/models/moonshotai-kimi-k3-1-pro) | Moonshot AI | $0.253 | $8.80 | $0.18 | 1.05M | `moonshotai/kimi-k3.1-pro` |
 | [Kimi K3](https://aimodels.apphelp.net/en/models/moonshotai-kimi-k3) | Moonshot AI | $0.192 | $16.00 | $0.182 | 1.05M | `moonshotai/kimi-k3` |
 | [Kimi K2.7 Code](https://aimodels.apphelp.net/en/models/moonshotai-kimi-k2-7-code) | Moonshot AI | $0.63 | $3.50 | $0.15 | 262K | `moonshotai/kimi-k2.7-code` |
+| [GLM 5.4](https://aimodels.apphelp.net/en/models/z-ai-glm-5-4) | Z.ai (Zhipu) | $1.40 | $4.40 | $0.26 | 1.05M | `z-ai/glm-5.4` |
 | [GLM 5.3 FlashX Legal](https://aimodels.apphelp.net/en/models/z-ai-glm-5-3-flashx-legal) | Z.ai (Zhipu) | $0.37 | $1.25 | $0.075 | 1.05M | `z-ai/glm-5.3-flashx-legal` |
 | [GLM 5.3 Prime](https://aimodels.apphelp.net/en/models/z-ai-glm-5-3-prime) | Z.ai (Zhipu) | $1.68 | $5.28 | $0.336 | 1M | `z-ai/glm-5.3-prime` |
-| [GLM 5.3 FlashX](https://aimodels.apphelp.net/en/models/z-ai-glm-5-3-flashx) | Z.ai (Zhipu) | $0.37 | $1.25 | $0.075 | 1.05M | `z-ai/glm-5.3-flashx` |
 <!-- auto:popular:end -->
 
 ### Cheapest models with ≥ 128K context and tool calling
@@ -148,41 +148,41 @@ Ranked by a typical 3:1 input:output mix. Full rankings by use case: [cheapest m
 | # | Model | Provider | Input / 1M | Output / 1M | Context | 1M in + 250K out |
 |--:|---|---|--:|--:|--:|--:|
 | 1 | [Mistral Nemo](https://aimodels.apphelp.net/en/models/mistralai-mistral-nemo) | Mistral AI | $0.029 | $0.03 | 131K | $0.0365 |
-| 2 | [GLM 5.3 Flash](https://aimodels.apphelp.net/en/models/z-ai-glm-5-3-flash) | Z.ai (Zhipu) | $0.0356 | $0.0815 | 1.05M | $0.056 |
-| 3 | [Qwen3.7 Flash](https://aimodels.apphelp.net/en/models/qwen-qwen3-7-flash) | Qwen (Alibaba) | $0.03 | $0.13 | 1M | $0.0625 |
-| 4 | [Llama 3.1 8B Instruct](https://aimodels.apphelp.net/en/models/meta-llama-llama-3-1-8b-instruct) | Meta | $0.05 | $0.08 | 131K | $0.07 |
-| 5 | [Nova Micro 1.0](https://aimodels.apphelp.net/en/models/amazon-nova-micro-v1) | Amazon | $0.035 | $0.14 | 128K | $0.07 |
-| 6 | [DeepSeek V4.1 Flash 1017](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) | DeepSeek | $0.02 | $0.2 | 1.05M | $0.07 |
-| 7 | [Command R7B (12-2024)](https://aimodels.apphelp.net/en/models/cohere-command-r7b-12-2024) | Cohere | $0.0375 | $0.15 | 128K | $0.075 |
+| 2 | [Qwen3.7 Flash](https://aimodels.apphelp.net/en/models/qwen-qwen3-7-flash) | Qwen (Alibaba) | $0.03 | $0.13 | 1M | $0.0625 |
+| 3 | [Llama 3.1 8B Instruct](https://aimodels.apphelp.net/en/models/meta-llama-llama-3-1-8b-instruct) | Meta | $0.05 | $0.08 | 131K | $0.07 |
+| 4 | [Nova Micro 1.0](https://aimodels.apphelp.net/en/models/amazon-nova-micro-v1) | Amazon | $0.035 | $0.14 | 128K | $0.07 |
+| 5 | [DeepSeek V4.1 Flash 1017](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) | DeepSeek | $0.02 | $0.2 | 1.05M | $0.07 |
+| 6 | [Command R7B (12-2024)](https://aimodels.apphelp.net/en/models/cohere-command-r7b-12-2024) | Cohere | $0.0375 | $0.15 | 128K | $0.075 |
+| 7 | [gpt-oss-120b](https://aimodels.apphelp.net/en/models/gpt-oss-120b) | OpenAI | $0.03 | $0.187 | 131K | $0.0767 |
 | 8 | [Gemma 3 12B](https://aimodels.apphelp.net/en/models/google-gemma-3-12b-it) | Google | $0.05 | $0.15 | 131K | $0.0875 |
-| 9 | [Qwen3.5-9B](https://aimodels.apphelp.net/en/models/qwen-qwen3-5-9b) | Qwen (Alibaba) | $0.085 | $0.125 | 262K | $0.116 |
-| 10 | [Ministral 3 3B 2512](https://aimodels.apphelp.net/en/models/mistralai-ministral-3b-2512) | Mistral AI | $0.1 | $0.1 | 131K | $0.125 |
+| 9 | [Nemotron 3.5 Lightning](https://aimodels.apphelp.net/en/models/nvidia-nemotron-3-5-lightning) | NVIDIA | $0.05 | $0.16 | 1.05M | $0.09 |
+| 10 | [Qwen3.5-9B](https://aimodels.apphelp.net/en/models/qwen-qwen3-5-9b) | Qwen (Alibaba) | $0.085 | $0.125 | 262K | $0.116 |
 <!-- auto:cheapest:end -->
 
 ### What changed in the last 7 days
 
 <!-- auto:changes:start -->
-- 2026-12-01 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) input: $0.888 → $0.867 / 1M
-- 2026-12-01 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) output: $1.51 → $1.52 / 1M
-- 2026-12-01 · [DeepSeek V4 Pro 0813](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro-0813) input: $0.0999 → $0.111 / 1M
-- 2026-12-01 · [DeepSeek V4 Pro 0813](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro-0813) output: $5.00 → $4.30 / 1M
-- 2026-12-01 · [DeepSeek V4 Pro 0813](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro-0813) cached input: $0.0999 → $0.097 / 1M
-- 2026-12-01 · [DeepSeek V4 Pro 0813](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro-0813) max output: 393K → 944K
-- 2026-12-01 · [DeepSeek V4.1 Flash 1017](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) input: $0.3 → $0.02 / 1M
-- 2026-12-01 · [DeepSeek V4.1 Flash 1017](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) output: $1.20 → $0.2 / 1M
-- 2026-12-01 · [DeepSeek V4.1 Flash 1017](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) cached input: $0.006 → $0.001 / 1M
-- 2026-12-01 · [DeepSeek V4.1 Flash 1017](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) max output: 393K → 384K
-- 2026-12-01 · retired [Gemini 2.5 Flash](https://aimodels.apphelp.net/en/models/google-gemini-2-5-flash)
-- 2026-12-01 · retired [Gemini 2.5 Pro](https://aimodels.apphelp.net/en/models/google-gemini-2-5-pro)
-- 2026-12-01 · [Gemini 4 Argon](https://aimodels.apphelp.net/en/models/google-gemini-4-argon) input: $2.00 → $4.00 / 1M
-- 2026-12-01 · [Gemini 4 Argon](https://aimodels.apphelp.net/en/models/google-gemini-4-argon) output: $10.00 → $20.00 / 1M
-- 2026-12-01 · [Gemini 4 Argon](https://aimodels.apphelp.net/en/models/google-gemini-4-argon) cached input: $0.1 → $0.2 / 1M
-- 2026-12-01 · [Gemini 4 Carbon](https://aimodels.apphelp.net/en/models/google-gemini-4-carbon) input: $2.00 → $4.00 / 1M
-- 2026-12-01 · [Gemini 4 Carbon](https://aimodels.apphelp.net/en/models/google-gemini-4-carbon) output: $10.00 → $20.00 / 1M
-- 2026-12-01 · [Gemini 4 Carbon](https://aimodels.apphelp.net/en/models/google-gemini-4-carbon) cached input: $0.1 → $0.2 / 1M
-- 2026-12-01 · [Gemma 3 27B](https://aimodels.apphelp.net/en/models/google-gemma-3-27b-it) output: $0.16 → $0.45 / 1M
-- 2026-12-01 · [Gemma 3 27B](https://aimodels.apphelp.net/en/models/google-gemma-3-27b-it) cached input: — → $0.04 / 1M
-- … and 210 more in [`data/changelog.json`](data/changelog.json)
+- 2026-12-02 · 🆕 [Amazon Ergo](https://aimodels.apphelp.net/en/models/amazon-ergo-1-0) — $1.00 in / $3.00 out, 1.05M context
+- 2026-12-02 · [R1 0528](https://aimodels.apphelp.net/en/models/deepseek-deepseek-r1-0528) output: $2.18 → $2.15 / 1M
+- 2026-12-02 · [R1 0528](https://aimodels.apphelp.net/en/models/deepseek-deepseek-r1-0528) cached input: — → $0.35 / 1M
+- 2026-12-02 · [R1 0528](https://aimodels.apphelp.net/en/models/deepseek-deepseek-r1-0528) max output: 147K → 33K
+- 2026-12-02 · [DeepSeek V4 Flash 0731](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-0731) input: $0.0456 → $0.13 / 1M
+- 2026-12-02 · [DeepSeek V4 Flash 0731](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-0731) output: $0.27 → $0.23 / 1M
+- 2026-12-02 · [DeepSeek V4 Flash 0731](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-0731) cached input: $0.035 → $0.125 / 1M
+- 2026-12-02 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) input: $0.867 → $0.602 / 1M
+- 2026-12-02 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) output: $1.52 → $1.52 / 1M
+- 2026-12-02 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) cached input: $0.2 → $0.22 / 1M
+- 2026-12-02 · [DeepSeek V4 Pro 0813](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro-0813) input: $0.111 → $0.275 / 1M
+- 2026-12-02 · [DeepSeek V4 Pro 0813](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro-0813) cached input: $0.097 → $0.274 / 1M
+- 2026-12-02 · [DeepSeek V4.1 Flash](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash) output: $0.567 → $0.48 / 1M
+- 2026-12-02 · [Gemma 4 26B A4B ](https://aimodels.apphelp.net/en/models/google-gemma-4-26b-a4b-it) input: $0.09 → $0.0765 / 1M
+- 2026-12-02 · [Gemma 4 26B A4B ](https://aimodels.apphelp.net/en/models/google-gemma-4-26b-a4b-it) output: $0.3 → $0.255 / 1M
+- 2026-12-02 · [Gemma 4 26B A4B ](https://aimodels.apphelp.net/en/models/google-gemma-4-26b-a4b-it) cached input: $0.05 → $0.0425 / 1M
+- 2026-12-02 · [Muse Ember](https://aimodels.apphelp.net/en/models/meta-muse-ember) max output: 944K → 524K
+- 2026-12-02 · [Muse Glimmer 30B](https://aimodels.apphelp.net/en/models/meta-muse-glimmer-30b) input: $0.3 → $0.25 / 1M
+- 2026-12-02 · [Muse Glimmer 30B](https://aimodels.apphelp.net/en/models/meta-muse-glimmer-30b) output: $1.20 → $1.10 / 1M
+- 2026-12-02 · [Muse Glimmer 30B](https://aimodels.apphelp.net/en/models/meta-muse-glimmer-30b) cached input: $0.04 → $0.03 / 1M
+- … and 227 more in [`data/changelog.json`](data/changelog.json)
 <!-- auto:changes:end -->
 
 Subscribe to price changes and new models: [RSS feed](https://aimodels.apphelp.net/feed.xml) or ⭐ star / 👀 watch this repo.
