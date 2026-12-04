@@ -1,7 +1,36 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "models": [
+  {
+   "id": "minimax/minimax-m4",
+   "slug": "minimax-minimax-m4",
+   "name": "MiniMax M4",
+   "provider": "minimax",
+   "providerName": "MiniMax",
+   "released": "2026-12-03",
+   "context": 1000000,
+   "maxOutput": 524288,
+   "input": 0.8,
+   "output": 3.1,
+   "cacheRead": 0.05,
+   "image": null,
+   "inputModalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "reasoning": true,
+   "tools": true,
+   "structuredOutputs": true,
+   "openWeights": false,
+   "intelligenceIndex": null,
+   "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+   "firstSeen": "2026-12-04"
+  },
   {
    "id": "z-ai/glm-5.4",
    "slug": "z-ai-glm-5-4",
@@ -54,7 +83,7 @@
    "tools": true,
    "structuredOutputs": true,
    "openWeights": true,
-   "intelligenceIndex": null,
+   "intelligenceIndex": 38,
    "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
    "firstSeen": "2026-12-02"
   },
@@ -65,7 +94,7 @@
    "provider": "stepfun",
    "providerName": "StepFun",
    "released": "2026-11-30",
-   "context": 1000000,
+   "context": 1048576,
    "maxOutput": 64000,
    "input": 1,
    "output": 2.7,
@@ -82,7 +111,7 @@
    "reasoning": true,
    "tools": true,
    "structuredOutputs": true,
-   "openWeights": false,
+   "openWeights": true,
    "intelligenceIndex": null,
    "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
    "firstSeen": "2026-12-01"
@@ -111,7 +140,7 @@
    ],
    "reasoning": true,
    "tools": true,
-   "structuredOutputs": false,
+   "structuredOutputs": true,
    "openWeights": true,
    "intelligenceIndex": null,
    "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
@@ -345,7 +374,7 @@
    "tools": true,
    "structuredOutputs": true,
    "openWeights": true,
-   "intelligenceIndex": null,
+   "intelligenceIndex": 24,
    "description": "Hy4 flash is a cost-efficient variant of Hy4 from Tencent, served with roughly a quarter of the flagship's parameter count for lower latency and cost. It targets code assistance, agent...",
    "firstSeen": "2026-11-16"
   },
@@ -711,9 +740,9 @@
    "released": "2026-10-19",
    "context": 1048576,
    "maxOutput": 524288,
-   "input": 0.075,
-   "output": 0.3,
-   "cacheRead": 0.0075,
+   "input": 0.15,
+   "output": 0.6,
+   "cacheRead": 0.015,
    "image": null,
    "inputModalities": [
     "text",
@@ -908,7 +937,8 @@
    "openWeights": true,
    "intelligenceIndex": 40,
    "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
-   "firstSeen": "2026-10-08"
+   "firstSeen": "2026-10-08",
+   "retired": "2026-12-04"
   },
   {
    "id": "anthropic/claude-haiku-5.5",
@@ -1499,7 +1529,7 @@
    "released": "2026-09-10",
    "context": 1048576,
    "maxOutput": 943718,
-   "input": 0.051,
+   "input": 0.0505,
    "output": 0.48,
    "cacheRead": 0.018,
    "image": null,
@@ -1734,9 +1764,9 @@
    "released": "2026-08-28",
    "context": 1048576,
    "maxOutput": 64000,
-   "input": 0.7506,
-   "output": 2.2509,
-   "cacheRead": 0.0378,
+   "input": 0.834,
+   "output": 2.501,
+   "cacheRead": 0.042,
    "image": null,
    "inputModalities": [
     "text"
@@ -2073,10 +2103,10 @@
    "providerName": "DeepSeek",
    "released": "2026-08-12",
    "context": 1048576,
-   "maxOutput": 943718,
-   "input": 0.275,
-   "output": 4.3,
-   "cacheRead": 0.274,
+   "maxOutput": 393216,
+   "input": 0.2942,
+   "output": 4.4,
+   "cacheRead": 0.29,
    "image": null,
    "inputModalities": [
     "text"
@@ -2155,11 +2185,11 @@
    "provider": "nvidia",
    "providerName": "NVIDIA",
    "released": "2026-08-11",
-   "context": 1048576,
-   "maxOutput": 943718,
-   "input": 0.05,
+   "context": 262144,
+   "maxOutput": 32768,
+   "input": 0.06,
    "output": 0.16,
-   "cacheRead": 0.01,
+   "cacheRead": 0.03,
    "image": null,
    "inputModalities": [
     "text"
@@ -2183,10 +2213,10 @@
    "providerName": "Meta",
    "released": "2026-08-09",
    "context": 131072,
-   "maxOutput": 117964,
-   "input": 0.25,
-   "output": 1.1,
-   "cacheRead": 0.03,
+   "maxOutput": 16384,
+   "input": 0.3,
+   "output": 1.2,
+   "cacheRead": 0.04,
    "image": null,
    "inputModalities": [
     "text",
@@ -2242,9 +2272,9 @@
    "released": "2026-07-31",
    "context": 1048576,
    "maxOutput": 943718,
-   "input": 0.13,
-   "output": 0.23,
-   "cacheRead": 0.125,
+   "input": 0.0458,
+   "output": 0.27,
+   "cacheRead": 0.035,
    "image": null,
    "inputModalities": [
     "text"
@@ -2651,9 +2681,9 @@
    "released": "2026-07-06",
    "context": 262144,
    "maxOutput": 128000,
-   "input": 0.0825,
-   "output": 0.33,
-   "cacheRead": 0.0206,
+   "input": 0.132,
+   "output": 0.528,
+   "cacheRead": 0.033,
    "image": null,
    "inputModalities": [
     "text"
@@ -3283,9 +3313,9 @@
    "released": "2026-04-27",
    "context": 262144,
    "maxOutput": 65536,
-   "input": 0.111,
-   "output": 0.833,
-   "cacheRead": 0.1,
+   "input": 0.116,
+   "output": 0.867,
+   "cacheRead": 0.104,
    "image": null,
    "inputModalities": [
     "text",
@@ -3368,9 +3398,9 @@
    "released": "2026-04-24",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.6018,
-   "output": 1.5239,
-   "cacheRead": 0.22,
+   "input": 0.89,
+   "output": 1.5069,
+   "cacheRead": 0.2,
    "image": null,
    "inputModalities": [
     "text"
@@ -4547,10 +4577,10 @@
    "providerName": "Moonshot AI",
    "released": "2026-01-27",
    "context": 262144,
-   "maxOutput": 131072,
-   "input": 0.6,
-   "output": 3,
-   "cacheRead": null,
+   "maxOutput": 235929,
+   "input": 0.5,
+   "output": 2.5,
+   "cacheRead": 0.15,
    "image": null,
    "inputModalities": [
     "text",
