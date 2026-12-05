@@ -1,6 +1,6 @@
 id,name,provider,provider_name,input_per_1m,output_per_1m,cached_input_per_1m,context,max_output,released,first_seen,reasoning,tools,structured_outputs,vision,open_weights,url
 amazon/ergo-1.0,Amazon Ergo,amazon,Amazon,1,3,0.03,1048576,131072,2026-12-01,2026-12-02,true,true,true,false,true,https://aimodels.apphelp.net/en/models/amazon-ergo-1-0
-amazon/nova-2-lite-v1,Nova 2 Lite,amazon,Amazon,0.3,2.5,,1000000,65535,2025-12-02,2025-12-02,true,true,false,true,false,https://aimodels.apphelp.net/en/models/amazon-nova-2-lite-v1
+amazon/nova-2-lite-v1,Nova 2 Lite,amazon,Amazon,0.33,2.75,,1000000,65535,2025-12-02,2025-12-02,true,true,false,true,false,https://aimodels.apphelp.net/en/models/amazon-nova-2-lite-v1
 amazon/nova-lite-v1,Nova Lite 1.0,amazon,Amazon,0.06,0.24,,300000,5120,2024-12-05,2024-12-05,false,true,false,true,false,https://aimodels.apphelp.net/en/models/amazon-nova-lite-v1
 amazon/nova-micro-v1,Nova Micro 1.0,amazon,Amazon,0.035,0.14,,128000,5120,2024-12-05,2024-12-05,false,true,false,false,false,https://aimodels.apphelp.net/en/models/amazon-nova-micro-v1
 amazon/nova-premier-v1,Nova Premier 1.0,amazon,Amazon,2.5,12.5,0.625,1000000,32000,2025-10-31,2025-10-31,false,true,false,true,false,https://aimodels.apphelp.net/en/models/amazon-nova-premier-v1
@@ -10,6 +10,9 @@ anthropic/claude-fable-5.1,Claude Fable 5.1,anthropic,Anthropic,10,50,0.25,10000
 anthropic/claude-fable-5.2,Claude Fable 5.2,anthropic,Anthropic,8,40,0.2,1000000,128000,2026-11-09,2026-11-09,true,true,true,true,false,https://aimodels.apphelp.net/en/models/anthropic-claude-fable-5-2
 anthropic/claude-haiku-4.5,Claude Haiku 4.5,anthropic,Anthropic,1,5,0.1,200000,64000,2025-10-15,2025-10-15,true,true,true,true,false,https://aimodels.apphelp.net/en/models/anthropic-claude-haiku-4-5
 anthropic/claude-haiku-5.5,Claude Haiku 5.5,anthropic,Anthropic,0.1,0.5,0.01,1000000,128000,2026-10-07,2026-10-07,true,true,true,true,false,https://aimodels.apphelp.net/en/models/anthropic-claude-haiku-5-5
+anthropic/claude-mythos-5,Claude Mythos 5,anthropic,Anthropic,10,50,1,1000000,128000,2026-10-29,2026-12-05,true,true,true,true,false,https://aimodels.apphelp.net/en/models/anthropic-claude-mythos-5
+anthropic/claude-mythos-5.1,Claude Mythos 5.1,anthropic,Anthropic,10,50,0.25,1000000,128000,2026-10-29,2026-12-05,true,true,true,true,false,https://aimodels.apphelp.net/en/models/anthropic-claude-mythos-5-1
+anthropic/claude-mythos-5.2,Claude Mythos 5.2,anthropic,Anthropic,8,40,0.2,1000000,128000,2026-11-09,2026-12-05,true,true,true,true,false,https://aimodels.apphelp.net/en/models/anthropic-claude-mythos-5-2
 anthropic/claude-opus-4.1,Claude Opus 4.1,anthropic,Anthropic,15,75,1.5,200000,32000,2025-08-05,2025-08-05,true,true,false,true,false,https://aimodels.apphelp.net/en/models/anthropic-claude-opus-4-1
 anthropic/claude-opus-4.5,Claude Opus 4.5,anthropic,Anthropic,5,25,0.5,200000,64000,2025-11-24,2025-11-24,true,true,true,true,false,https://aimodels.apphelp.net/en/models/anthropic-claude-opus-4-5
 anthropic/claude-opus-4.6,Claude Opus 4.6,anthropic,Anthropic,5,25,0.5,1000000,128000,2026-02-04,2026-02-04,true,true,true,true,false,https://aimodels.apphelp.net/en/models/anthropic-claude-opus-4-6
@@ -35,14 +38,14 @@ deepseek/deepseek-chat-v3-0324,DeepSeek V3 0324,deepseek,DeepSeek,0.25,1,,163840
 deepseek/deepseek-chat-v3.1,DeepSeek V3.1,deepseek,DeepSeek,0.25,0.95,0.13,163840,147456,2025-08-21,2025-08-21,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-chat-v3-1
 deepseek/deepseek-r1-0528,R1 0528,deepseek,DeepSeek,0.5,2.15,0.35,163840,32768,2025-05-28,2025-05-28,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-r1-0528
 deepseek/deepseek-v3.1-terminus,DeepSeek V3.1 Terminus,deepseek,DeepSeek,0.27,1,,163840,147456,2025-09-22,2025-09-22,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v3-1-terminus
-deepseek/deepseek-v3.2,DeepSeek V3.2,deepseek,DeepSeek,0.26,0.38,0.13,163840,147456,2025-12-01,2025-12-01,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v3-2
+deepseek/deepseek-v3.2,DeepSeek V3.2,deepseek,DeepSeek,0.259,0.8,0.14,163840,147456,2025-12-01,2025-12-01,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v3-2
 deepseek/deepseek-v3.2-exp,DeepSeek V3.2 Exp,deepseek,DeepSeek,0.27,0.41,,163840,147456,2025-09-29,2025-09-29,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v3-2-exp
 deepseek/deepseek-v4-flash,DeepSeek V4 Flash 0423,deepseek,DeepSeek,0.09,0.18,0.018,1048576,393216,2026-04-24,2026-04-24,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash
 deepseek/deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,deepseek,DeepSeek,0.0458,0.27,0.035,1048576,943718,2026-07-31,2026-07-31,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-0731
 deepseek/deepseek-v4-flash-vision-exp,DeepSeek V4 Flash Vision Exp,deepseek,DeepSeek,0.2156,0.6468,0.0069,1048576,262144,2026-08-21,2026-08-21,true,true,true,true,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-vision-exp
-deepseek/deepseek-v4-pro,DeepSeek V4 Pro 0423,deepseek,DeepSeek,0.89,1.5069,0.2,1048576,393216,2026-04-24,2026-04-24,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro
-deepseek/deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,deepseek,DeepSeek,0.2942,4.4,0.29,1048576,393216,2026-08-12,2026-08-12,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro-0813
-deepseek/deepseek-v4.1-flash,DeepSeek V4.1 Flash,deepseek,DeepSeek,0.0505,0.48,0.018,1048576,943718,2026-09-10,2026-09-10,true,true,true,true,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro 0423,deepseek,DeepSeek,0.3517,1.5074,0.24,1048576,393216,2026-04-24,2026-04-24,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro
+deepseek/deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,deepseek,DeepSeek,0.1307,4.4,0.13,1048576,393216,2026-08-12,2026-08-12,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro-0813
+deepseek/deepseek-v4.1-flash,DeepSeek V4.1 Flash,deepseek,DeepSeek,0.0503,0.48,0.018,1048576,943718,2026-09-10,2026-09-10,true,true,true,true,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash
 deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,deepseek,DeepSeek,0.02,0.2,0.001,1048576,384000,2026-10-17,2026-10-17,true,true,true,true,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017
 google/gemini-2.5-flash-image,Nano Banana (Gemini 2.5 Flash Image),google,Google,0.3,2.5,0.03,32768,8192,2025-10-07,2025-10-07,false,false,true,true,false,https://aimodels.apphelp.net/en/models/google-gemini-2-5-flash-image
 google/gemini-2.5-flash-lite,Gemini 2.5 Flash Lite,google,Google,0.1,0.4,0.01,1048576,65535,2025-07-22,2025-07-22,true,true,true,true,false,https://aimodels.apphelp.net/en/models/google-gemini-2-5-flash-lite
@@ -73,7 +76,7 @@ google/gemma-2-27b-it,Gemma 2 27B,google,Google,0.65,0.65,,8192,2048,2024-07-13,
 google/gemma-3-12b-it,Gemma 3 12B,google,Google,0.05,0.15,,131072,16384,2025-03-13,2025-03-13,false,true,true,true,true,https://aimodels.apphelp.net/en/models/google-gemma-3-12b-it
 google/gemma-3-27b-it,Gemma 3 27B,google,Google,0.08,0.45,0.04,131072,117964,2025-03-12,2025-03-12,false,true,true,true,true,https://aimodels.apphelp.net/en/models/google-gemma-3-27b-it
 google/gemma-3-4b-it,Gemma 3 4B,google,Google,0.05,0.1,,131072,16384,2025-03-13,2025-03-13,false,false,true,true,true,https://aimodels.apphelp.net/en/models/google-gemma-3-4b-it
-google/gemma-4-26b-a4b-it,Gemma 4 26B A4B ,google,Google,0.0765,0.255,0.0425,262144,235929,2026-04-03,2026-04-03,true,true,true,true,true,https://aimodels.apphelp.net/en/models/google-gemma-4-26b-a4b-it
+google/gemma-4-26b-a4b-it,Gemma 4 26B A4B ,google,Google,0.0675,0.225,0.0375,262144,235929,2026-04-03,2026-04-03,true,true,true,true,true,https://aimodels.apphelp.net/en/models/google-gemma-4-26b-a4b-it
 google/gemma-4-31b-it,Gemma 4 31B,google,Google,0.2,0.4,,262144,16384,2026-04-02,2026-04-02,true,true,true,true,true,https://aimodels.apphelp.net/en/models/google-gemma-4-31b-it
 meta-llama/llama-3.1-70b-instruct,Llama 3.1 70B Instruct,meta-llama,Meta,0.72,0.72,,131072,8192,2024-07-23,2024-07-23,false,true,false,false,true,https://aimodels.apphelp.net/en/models/meta-llama-llama-3-1-70b-instruct
 meta-llama/llama-3.1-8b-instruct,Llama 3.1 8B Instruct,meta-llama,Meta,0.05,0.08,0.025,131072,117964,2024-07-23,2024-07-23,false,true,true,false,true,https://aimodels.apphelp.net/en/models/meta-llama-llama-3-1-8b-instruct
@@ -117,9 +120,9 @@ mistralai/mixtral-8x22b-instruct,Mixtral 8x22B Instruct,mistralai,Mistral AI,2,6
 mistralai/pixtral-large-2502,Pixtral Large 2502,mistralai,Mistral AI,2,6,,128000,102400,2026-11-20,2026-11-20,false,false,false,true,false,https://aimodels.apphelp.net/en/models/mistralai-pixtral-large-2502
 mistralai/voxtral-small-24b-2507,Voxtral Small 24B 2507,mistralai,Mistral AI,0.1,0.3,0.01,32768,26214,2025-10-30,2025-10-30,false,true,true,false,true,https://aimodels.apphelp.net/en/models/mistralai-voxtral-small-24b-2507
 moonshotai/kimi-k2.5,Kimi K2.5,moonshotai,Moonshot AI,0.5,2.5,0.15,262144,235929,2026-01-27,2026-01-27,true,true,true,true,true,https://aimodels.apphelp.net/en/models/moonshotai-kimi-k2-5
-moonshotai/kimi-k2.6,Kimi K2.6,moonshotai,Moonshot AI,0.65,3.41,0.15,262144,235929,2026-04-20,2026-04-20,true,true,true,true,true,https://aimodels.apphelp.net/en/models/moonshotai-kimi-k2-6
+moonshotai/kimi-k2.6,Kimi K2.6,moonshotai,Moonshot AI,0.95,4,0.16,262144,235929,2026-04-20,2026-04-20,true,true,true,true,true,https://aimodels.apphelp.net/en/models/moonshotai-kimi-k2-6
 moonshotai/kimi-k2.7-code,Kimi K2.7 Code,moonshotai,Moonshot AI,0.63,3.5,0.15,262144,235929,2026-06-12,2026-06-12,true,true,true,true,true,https://aimodels.apphelp.net/en/models/moonshotai-kimi-k2-7-code
-moonshotai/kimi-k3,Kimi K3,moonshotai,Moonshot AI,0.192,16,0.182,1048576,943718,2026-07-16,2026-07-16,true,true,true,true,true,https://aimodels.apphelp.net/en/models/moonshotai-kimi-k3
+moonshotai/kimi-k3,Kimi K3,moonshotai,Moonshot AI,0.192,15.9,0.182,1048576,943718,2026-07-16,2026-07-16,true,true,true,true,true,https://aimodels.apphelp.net/en/models/moonshotai-kimi-k3
 moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro,moonshotai,Moonshot AI,0.253,8.8,0.18,1048576,943718,2026-10-23,2026-10-23,true,true,true,true,true,https://aimodels.apphelp.net/en/models/moonshotai-kimi-k3-1-pro
 nvidia/nemotron-3-nano-30b-a3b,Nemotron 3 Nano 30B A3B,nvidia,NVIDIA,0.06,0.24,0.012,262144,235929,2025-12-14,2025-12-14,true,true,true,false,true,https://aimodels.apphelp.net/en/models/nvidia-nemotron-3-nano-30b-a3b
 nvidia/nemotron-3-super-120b-a12b,Nemotron 3 Super,nvidia,NVIDIA,0.075,0.4,,262144,16384,2026-03-11,2026-03-11,true,true,true,false,true,https://aimodels.apphelp.net/en/models/nvidia-nemotron-3-super-120b-a12b
@@ -159,6 +162,7 @@ openai/gpt-5.4-nano,GPT-5.4 Nano,openai,OpenAI,0.2,1.25,0.02,400000,128000,2026-
 openai/gpt-5.4-pro,GPT-5.4 Pro,openai,OpenAI,30,180,,1050000,128000,2026-03-05,2026-03-05,true,true,true,true,false,https://aimodels.apphelp.net/en/models/gpt-5-4-pro
 openai/gpt-5.5,GPT-5.5,openai,OpenAI,5,30,0.5,1050000,128000,2026-04-24,2026-04-24,true,true,true,true,false,https://aimodels.apphelp.net/en/models/gpt-5-5
 openai/gpt-5.5-pro,GPT-5.5 Pro,openai,OpenAI,30,180,,1050000,128000,2026-04-24,2026-04-24,true,true,true,true,false,https://aimodels.apphelp.net/en/models/gpt-5-5-pro
+openai/gpt-5.6-cyber,GPT-5.6 Cyber,openai,OpenAI,12.5,75,1.25,400000,128000,2026-10-29,2026-12-05,true,true,true,true,false,https://aimodels.apphelp.net/en/models/gpt-5-6-cyber
 openai/gpt-5.6-luna,GPT-5.6 Luna,openai,OpenAI,0.2,1.2,0.02,1050000,128000,2026-07-09,2026-07-09,true,true,true,true,false,https://aimodels.apphelp.net/en/models/gpt-5-6-luna
 openai/gpt-5.6-luna-pro,GPT-5.6 Luna Pro,openai,OpenAI,0.2,1.2,0.02,1050000,128000,2026-07-09,2026-07-09,true,true,true,true,false,https://aimodels.apphelp.net/en/models/gpt-5-6-luna-pro
 openai/gpt-5.6-sol,GPT-5.6 Sol,openai,OpenAI,5,30,0.5,1050000,128000,2026-07-09,2026-07-09,true,true,true,true,false,https://aimodels.apphelp.net/en/models/gpt-5-6-sol
@@ -182,7 +186,7 @@ openai/gpt-6.2-sol-pro,GPT-6.2 Sol Pro,openai,OpenAI,2,10,0.1,1050000,128000,202
 openai/gpt-audio,GPT Audio,openai,OpenAI,2.5,10,,128000,16384,2026-01-19,2026-01-19,false,true,true,false,false,https://aimodels.apphelp.net/en/models/gpt-audio
 openai/gpt-audio-mini,GPT Audio Mini,openai,OpenAI,0.6,2.4,,128000,16384,2026-01-19,2026-01-19,false,true,true,false,false,https://aimodels.apphelp.net/en/models/gpt-audio-mini
 openai/gpt-chat-latest,GPT Chat Latest,openai,OpenAI,5,30,0.5,400000,128000,2026-05-05,2026-05-05,false,true,true,true,false,https://aimodels.apphelp.net/en/models/gpt-chat-latest
-openai/gpt-oss-120b,gpt-oss-120b,openai,OpenAI,0.03,0.187,0.03,131072,117964,2025-08-05,2025-08-05,true,true,true,false,true,https://aimodels.apphelp.net/en/models/gpt-oss-120b
+openai/gpt-oss-120b,gpt-oss-120b,openai,OpenAI,0.09,0.36,,131072,117964,2025-08-05,2025-08-05,true,true,true,false,true,https://aimodels.apphelp.net/en/models/gpt-oss-120b
 openai/gpt-oss-20b,gpt-oss-20b,openai,OpenAI,0.17,0.36,0.09,131072,65536,2025-08-05,2025-08-05,true,true,true,false,true,https://aimodels.apphelp.net/en/models/gpt-oss-20b
 openai/gpt-oss-safeguard-20b,gpt-oss-safeguard-20b,openai,OpenAI,0.17,0.36,0.09,131072,65536,2025-10-29,2025-10-29,true,true,true,false,true,https://aimodels.apphelp.net/en/models/gpt-oss-safeguard-20b
 openai/o3,o3,openai,OpenAI,2,8,0.5,200000,100000,2025-04-16,2025-04-16,true,true,true,true,false,https://aimodels.apphelp.net/en/models/o3
@@ -218,7 +222,7 @@ qwen/qwen3.5-flash-02-23,Qwen3.5-Flash,qwen,Qwen (Alibaba),0.065,0.26,,1000000,6
 qwen/qwen3.5-plus-02-15,Qwen3.5 Plus 2026-02-15,qwen,Qwen (Alibaba),0.26,1.56,,1000000,65536,2026-02-16,2026-02-16,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-5-plus-02-15
 qwen/qwen3.5-plus-20260420,Qwen3.5 Plus 2026-04-20,qwen,Qwen (Alibaba),0.3,1.8,,1000000,65536,2026-04-27,2026-04-27,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-5-plus-20260420
 qwen/qwen3.6-27b,Qwen3.6 27B,qwen,Qwen (Alibaba),0.25,2,0.025,262144,65536,2026-04-27,2026-04-27,true,true,true,true,true,https://aimodels.apphelp.net/en/models/qwen-qwen3-6-27b
-qwen/qwen3.6-35b-a3b,Qwen3.6 35B A3B,qwen,Qwen (Alibaba),0.116,0.867,0.104,262144,65536,2026-04-27,2026-04-27,true,true,true,true,true,https://aimodels.apphelp.net/en/models/qwen-qwen3-6-35b-a3b
+qwen/qwen3.6-35b-a3b,Qwen3.6 35B A3B,qwen,Qwen (Alibaba),0.109,0.815,0.098,262144,65536,2026-04-27,2026-04-27,true,true,true,true,true,https://aimodels.apphelp.net/en/models/qwen-qwen3-6-35b-a3b
 qwen/qwen3.6-flash,Qwen3.6 Flash,qwen,Qwen (Alibaba),0.1875,1.125,,1000000,65536,2026-04-27,2026-04-27,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-6-flash
 qwen/qwen3.6-plus,Qwen3.6 Plus,qwen,Qwen (Alibaba),0.325,1.95,,1000000,65536,2026-04-02,2026-04-02,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-6-plus
 qwen/qwen3.7-flash,Qwen3.7 Flash,qwen,Qwen (Alibaba),0.03,0.13,0.006,1000000,65536,2026-07-27,2026-07-27,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-7-flash
@@ -230,14 +234,15 @@ qwen/qwen3.8-flash,Qwen3.8 Flash,qwen,Qwen (Alibaba),0.15,0.47,0.016,1000000,131
 qwen/qwen3.8-max-0902,Qwen3.8 Max (0902),qwen,Qwen (Alibaba),2,6,0.25,1000000,131072,2026-09-03,2026-09-03,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-8-max-0902
 qwen/qwen3.8-max-prime,Qwen3.8 Max Prime,qwen,Qwen (Alibaba),4,12,0.5,1000000,131072,2026-09-23,2026-09-23,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-8-max-prime
 qwen/qwen3.8-omni-flash,Qwen3.8 Omni Flash,qwen,Qwen (Alibaba),0.15,0.47,0.016,1000000,131072,2026-09-21,2026-09-21,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-8-omni-flash
+qwen/qwen4-35b-a3b,Qwen4 35B A3B,qwen,Qwen (Alibaba),0.06,0.36,0.003,1048576,65536,2026-12-04,2026-12-05,true,true,true,true,true,https://aimodels.apphelp.net/en/models/qwen-qwen4-35b-a3b
 qwen/qwen4-max,Qwen4 Max,qwen,Qwen (Alibaba),1.425,4.275,0.0713,1000000,131072,2026-11-16,2026-11-16,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen4-max
 stepfun/step-3.7-flash,Step 3.7 Flash,stepfun,StepFun,0.2,1.15,0.04,256000,230400,2026-05-28,2026-05-28,true,true,true,true,true,https://aimodels.apphelp.net/en/models/stepfun-step-3-7-flash
-stepfun/step-5,Step 5,stepfun,StepFun,1,2.7,0.1,1048576,64000,2026-11-30,2026-12-01,true,true,true,true,true,https://aimodels.apphelp.net/en/models/stepfun-step-5
+stepfun/step-5,Step 5,stepfun,StepFun,1,2.7,0.1,1048576,943718,2026-11-30,2026-12-01,true,true,true,true,true,https://aimodels.apphelp.net/en/models/stepfun-step-5
 tencent/hy-mt2-1.8b,Hy-MT2-1.8B,tencent,Tencent,0.044,0.177,,8192,4096,2026-08-20,2026-08-20,false,false,false,false,true,https://aimodels.apphelp.net/en/models/tencent-hy-mt2-1-8b
 tencent/hy-mt2-30b-a3b,Hy-MT2-30B-A3B,tencent,Tencent,0.074,0.295,,8192,4096,2026-08-20,2026-08-20,false,false,true,false,true,https://aimodels.apphelp.net/en/models/tencent-hy-mt2-30b-a3b
 tencent/hy-mt2-7b,Hy-MT2-7B,tencent,Tencent,0.074,0.295,,8192,4096,2026-08-19,2026-08-19,false,false,true,false,true,https://aimodels.apphelp.net/en/models/tencent-hy-mt2-7b
 tencent/hy3,Hy3,tencent,Tencent,0.132,0.528,0.033,262144,128000,2026-07-06,2026-07-06,true,true,true,false,true,https://aimodels.apphelp.net/en/models/tencent-hy3
-tencent/hy4,Hy4,tencent,Tencent,0.417,1.2505,0.021,1048576,65536,2026-11-04,2026-11-04,true,true,true,true,true,https://aimodels.apphelp.net/en/models/tencent-hy4
+tencent/hy4,Hy4,tencent,Tencent,0.834,2.501,0.042,1048576,943718,2026-11-04,2026-11-04,true,true,true,true,true,https://aimodels.apphelp.net/en/models/tencent-hy4
 tencent/hy4-flash,Hy4 flash,tencent,Tencent,0.07,0.281,0.003,1048576,65536,2026-11-16,2026-11-16,true,true,true,true,true,https://aimodels.apphelp.net/en/models/tencent-hy4-flash
 tencent/hy4-preview,Hy4 preview,tencent,Tencent,0.834,2.501,0.042,1048576,64000,2026-08-28,2026-08-28,true,true,true,false,true,https://aimodels.apphelp.net/en/models/tencent-hy4-preview
 x-ai/grok-4.20,Grok 4.20,x-ai,xAI,1.25,2.5,0.2,2000000,1800000,2026-03-31,2026-03-31,true,true,true,true,false,https://aimodels.apphelp.net/en/models/x-ai-grok-4-20
