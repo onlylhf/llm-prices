@@ -1,6 +1,142 @@
 {
  "events": [
   {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "google/gemma-3-4b-it",
+   "field": "input",
+   "from": 0.05,
+   "to": 0.04
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "google/gemma-3-4b-it",
+   "field": "output",
+   "from": 0.1,
+   "to": 0.05
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "google/gemma-3-4b-it",
+   "field": "cacheRead",
+   "from": null,
+   "to": 0.02
+  },
+  {
+   "date": "2026-12-08",
+   "type": "spec",
+   "id": "google/gemma-3-4b-it",
+   "field": "maxOutput",
+   "from": 16384,
+   "to": 117964
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "google/gemma-4-26b-a4b-it",
+   "field": "input",
+   "from": 0.09,
+   "to": 0.0446
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "google/gemma-4-26b-a4b-it",
+   "field": "output",
+   "from": 0.3,
+   "to": 0.1634
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "google/gemma-4-26b-a4b-it",
+   "field": "cacheRead",
+   "from": 0.05,
+   "to": 0.0125
+  },
+  {
+   "date": "2026-12-08",
+   "type": "spec",
+   "id": "meta/muse-ember",
+   "field": "maxOutput",
+   "from": 524288,
+   "to": 943718
+  },
+  {
+   "date": "2026-12-08",
+   "type": "spec",
+   "id": "mistralai/mistral-small-3.2-24b-instruct",
+   "field": "context",
+   "from": 256000,
+   "to": 131072
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "field": "input",
+   "from": 0.5,
+   "to": 0.25
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "nvidia/nemotron-3-ultra-550b-a55b",
+   "field": "output",
+   "from": 2.15,
+   "to": 2
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "qwen/qwen3.6-27b",
+   "field": "output",
+   "from": 2,
+   "to": 2.43
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "qwen/qwen3.6-35b-a3b",
+   "field": "input",
+   "from": 0.117,
+   "to": 0.12
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "qwen/qwen3.6-35b-a3b",
+   "field": "output",
+   "from": 0.878,
+   "to": 0.9
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "qwen/qwen3.6-35b-a3b",
+   "field": "cacheRead",
+   "from": 0.105,
+   "to": 0.108
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "z-ai/glm-5.3-flash",
+   "field": "input",
+   "from": 0.0356,
+   "to": 0.0399
+  },
+  {
+   "date": "2026-12-08",
+   "type": "price",
+   "id": "z-ai/glm-5.3-flash",
+   "field": "output",
+   "from": 0.0815,
+   "to": 0.0784
+  },
+  {
    "date": "2026-12-07",
    "type": "added",
    "id": "baidu/ernie-5.5-flash-preview"
