@@ -51,23 +51,8 @@ export function tokens(n) {
 }
 
 const POPULAR_PROVIDERS = ["openai", "anthropic", "google", "x-ai", "deepseek", "qwen", "mistralai", "meta-llama", "moonshotai", "z-ai"];
-const LIVE_PROVIDERS = ["openai", "anthropic", "google", "x-ai", "deepseek", "qwen"];
 const byNewest = (a, b) => (b.released ?? "").localeCompare(a.released ?? "") || a.id.localeCompare(b.id);
 const link = (m) => `[${m.name.replace(/\|/g, "\\|")}](${hubUrl(m)})`;
-const escapeName = (name) => name.replace(/\|/g, "\\|").replace(/\]/g, "\\]");
-
-export function liveBadges(active) {
-  const rows = [];
-  for (const p of LIVE_PROVIDERS) {
-    const m = active.filter((x) => x.provider === p).sort(byNewest)[0];
-    if (!m) continue;
-    const name = escapeName(m.name);
-    const price = `[![${name} API price](${HUB}/badge/${m.slug}.svg)](${hubUrl(m)})`;
-    const context = `[![${name} context window](${HUB}/badge/${m.slug}-context.svg)](${hubUrl(m)})`;
-    rows.push(`| [${name}](${hubUrl(m)}) | ${price} | ${context} |`);
-  }
-  return ["| Model | Price | Context |", "|---|---|---|", ...rows].join("\n");
-}
 
 function popularTable(active) {
   const rows = [];
@@ -137,7 +122,6 @@ export function generate() {
   readme = replaceBlock(readme, "badges", `[![models](https://img.shields.io/badge/models-${active.length}-blue)](data/models.json) [![updated](https://img.shields.io/badge/data-${file.updated.replace(/-/g, "--")}-brightgreen)](data/changelog.json)`);
   readme = replaceBlock(readme, "popular", popularTable(active));
   readme = replaceBlock(readme, "cheapest", cheapestTable(active));
-  readme = replaceBlock(readme, "live-badges", liveBadges(active));
   readme = replaceBlock(readme, "changes", changesList(events, byId));
   writeFileSync(readmePath, readme);
   return { active: active.length, providers };

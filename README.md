@@ -187,35 +187,6 @@ Ranked by a typical 3:1 input:output mix. Full rankings by use case: [cheapest m
 
 Subscribe to price changes and new models: [RSS feed](https://aimodels.apphelp.net/feed.xml) or ⭐ star / 👀 watch this repo.
 
-## Live price badges
-
-These badges update daily from [AI Model Tracker](https://aimodels.apphelp.net) and can be embedded in any README — paste the snippet below once and the price and context window stay current.
-
-<!-- auto:live-badges:start -->
-| Model | Price | Context |
-|---|---|---|
-| [GPT-6.2 Astra](https://aimodels.apphelp.net/en/models/gpt-6-2-astra) | [![GPT-6.2 Astra API price](https://aimodels.apphelp.net/badge/gpt-6-2-astra.svg)](https://aimodels.apphelp.net/en/models/gpt-6-2-astra) | [![GPT-6.2 Astra context window](https://aimodels.apphelp.net/badge/gpt-6-2-astra-context.svg)](https://aimodels.apphelp.net/en/models/gpt-6-2-astra) |
-| [Claude Fable 5.2](https://aimodels.apphelp.net/en/models/anthropic-claude-fable-5-2) | [![Claude Fable 5.2 API price](https://aimodels.apphelp.net/badge/anthropic-claude-fable-5-2.svg)](https://aimodels.apphelp.net/en/models/anthropic-claude-fable-5-2) | [![Claude Fable 5.2 context window](https://aimodels.apphelp.net/badge/anthropic-claude-fable-5-2-context.svg)](https://aimodels.apphelp.net/en/models/anthropic-claude-fable-5-2) |
-| [Nano Banana 3](https://aimodels.apphelp.net/en/models/google-gemini-nano-banana-3) | [![Nano Banana 3 API price](https://aimodels.apphelp.net/badge/google-gemini-nano-banana-3.svg)](https://aimodels.apphelp.net/en/models/google-gemini-nano-banana-3) | [![Nano Banana 3 context window](https://aimodels.apphelp.net/badge/google-gemini-nano-banana-3-context.svg)](https://aimodels.apphelp.net/en/models/google-gemini-nano-banana-3) |
-| [Grok 4.7](https://aimodels.apphelp.net/en/models/x-ai-grok-4-7) | [![Grok 4.7 API price](https://aimodels.apphelp.net/badge/x-ai-grok-4-7.svg)](https://aimodels.apphelp.net/en/models/x-ai-grok-4-7) | [![Grok 4.7 context window](https://aimodels.apphelp.net/badge/x-ai-grok-4-7-context.svg)](https://aimodels.apphelp.net/en/models/x-ai-grok-4-7) |
-| [DeepSeek V4.1 Flash 1017](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) | [![DeepSeek V4.1 Flash 1017 API price](https://aimodels.apphelp.net/badge/deepseek-deepseek-v4-1-flash-1017.svg)](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) | [![DeepSeek V4.1 Flash 1017 context window](https://aimodels.apphelp.net/badge/deepseek-deepseek-v4-1-flash-1017-context.svg)](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) |
-| [Qwen4 35B A3B](https://aimodels.apphelp.net/en/models/qwen-qwen4-35b-a3b) | [![Qwen4 35B A3B API price](https://aimodels.apphelp.net/badge/qwen-qwen4-35b-a3b.svg)](https://aimodels.apphelp.net/en/models/qwen-qwen4-35b-a3b) | [![Qwen4 35B A3B context window](https://aimodels.apphelp.net/badge/qwen-qwen4-35b-a3b-context.svg)](https://aimodels.apphelp.net/en/models/qwen-qwen4-35b-a3b) |
-<!-- auto:live-badges:end -->
-
-### Embed one for any model
-
-Use the model's `<slug>` — the id from its `aimodels.apphelp.net/en/models/<slug>` page:
-
-```markdown
-[![Price](https://aimodels.apphelp.net/badge/<slug>.svg)](https://aimodels.apphelp.net/en/models/<slug>)
-[![Context window](https://aimodels.apphelp.net/badge/<slug>-context.svg)](https://aimodels.apphelp.net/en/models/<slug>)
-```
-
-```html
-<a href="https://aimodels.apphelp.net/en/models/<slug>"><img alt="price" src="https://aimodels.apphelp.net/badge/<slug>.svg"></a>
-<a href="https://aimodels.apphelp.net/en/models/<slug>"><img alt="context window" src="https://aimodels.apphelp.net/badge/<slug>-context.svg"></a>
-```
-
 ## API
 
 | Function | Returns |
