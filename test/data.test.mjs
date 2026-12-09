@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { CSV_COLUMNS, snapshotSource, toCsv } from "../scripts/generate.mjs";
+import { CSV_COLUMNS, liveBadges, snapshotSource, toCsv } from "../scripts/generate.mjs";
 
 const read = (p) => readFileSync(new URL(`../${p}`, import.meta.url), "utf8");
 const file = JSON.parse(read("data/models.json"));
@@ -52,4 +52,31 @@ test("README block replacement treats $ in content literally", async () => {
   const { replaceBlock } = await import("../scripts/generate.mjs");
   const out = replaceBlock("a <!-- auto:x:start -->old<!-- auto:x:end --> b", "x", "$15.00 $1 $&");
   assert.equal(out, "a <!-- auto:x:start -->\n$15.00 $1 $&\n<!-- auto:x:end --> b");
+});
+
+test("liveBadges renders one row per provider, in the fixed order, newest model wins", () => {
+  const models = [
+    { id: "qwen/q", name: "Qwen", provider: "qwen", slug: "qwen-q", released: "2026-01-02" },
+    { id: "openai/a", name: "OpenAI A", provider: "openai", slug: "openai-a", released: "2026-01-01" },
+    { id: "openai/b", name: "OpenAI B", provider: "openai", slug: "openai-b", released: "2026-01-03" },
+    { id: "anthropic/c", name: "Anthropic C", provider: "anthropic", slug: "anthropic-c", released: null },
+  ];
+  const md = liveBadges(models);
+  const lines = md.split("\n");
+
+  // header + separator + one row per provider, in openai → anthropic → qwen order
+  assert.equal(lines.length, 2 + 3);
+  assert.match(lines[2], /OpenAI B/); // newest openai model (released 2026-01-03), not "OpenAI A"
+  assert.match(lines[3], /Anthropic C/);
+  assert.match(lines[4], /Qwen/);
+
+  assert.match(lines[2], /\[!\[OpenAI B API price\]\(https:\/\/aimodels\.apphelp\.net\/badge\/openai-b\.svg\)\]/);
+  assert.match(lines[2], /\[!\[OpenAI B context window\]\(https:\/\/aimodels\.apphelp\.net\/badge\/openai-b-context\.svg\)\]/);
+});
+
+test("liveBadges escapes | and ] in model names", () => {
+  const models = [{ id: "openai/a", name: "A | B] C", provider: "openai", slug: "openai-a", released: "2026-01-01" }];
+  const md = liveBadges(models);
+  assert.match(md, /A \\\| B\\\] C API price/);
+  assert.match(md, /\[A \\\| B\\\] C\]\(https:\/\/aimodels\.apphelp\.net\/en\/models\/openai-a\)/);
 });
