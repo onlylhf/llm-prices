@@ -43,7 +43,7 @@ deepseek/deepseek-v3.2-exp,DeepSeek V3.2 Exp,deepseek,DeepSeek,0.27,0.41,,163840
 deepseek/deepseek-v4-flash,DeepSeek V4 Flash 0423,deepseek,DeepSeek,0.09,0.18,0.018,1048576,393216,2026-04-24,2026-04-24,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash
 deepseek/deepseek-v4-flash-0731,DeepSeek V4 Flash 0731,deepseek,DeepSeek,0.06,0.18,0.015,1048576,384000,2026-07-31,2026-07-31,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-0731
 deepseek/deepseek-v4-flash-vision-exp,DeepSeek V4 Flash Vision Exp,deepseek,DeepSeek,0.2156,0.6468,0.0069,1048576,262144,2026-08-21,2026-08-21,true,true,true,true,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-vision-exp
-deepseek/deepseek-v4-pro,DeepSeek V4 Pro 0423,deepseek,DeepSeek,0.5747,1.5286,0.22,1048576,393216,2026-04-24,2026-04-24,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro
+deepseek/deepseek-v4-pro,DeepSeek V4 Pro 0423,deepseek,DeepSeek,0.5545,1.5427,0.22,1048576,393216,2026-04-24,2026-04-24,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro
 deepseek/deepseek-v4-pro-0813,DeepSeek V4 Pro 0813,deepseek,DeepSeek,0.1294,4.4,0.13,1048576,393216,2026-08-12,2026-08-12,true,true,true,false,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro-0813
 deepseek/deepseek-v4.1-flash,DeepSeek V4.1 Flash,deepseek,DeepSeek,0.12,0.48,0.0024,1048576,393216,2026-09-10,2026-09-10,true,true,true,true,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash
 deepseek/deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,deepseek,DeepSeek,0.045,0.25,0.0025,1048576,943718,2026-10-17,2026-10-17,true,true,true,true,true,https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017
@@ -210,12 +210,12 @@ qwen/qwen3.5-122b-a10b,Qwen3.5-122B-A10B,qwen,Qwen (Alibaba),0.26,2.08,,262144,6
 qwen/qwen3.5-27b,Qwen3.5-27B,qwen,Qwen (Alibaba),0.26,2.6,,262144,81920,2026-02-25,2026-02-25,true,true,true,true,true,https://aimodels.apphelp.net/en/models/qwen-qwen3-5-27b
 qwen/qwen3.5-35b-a3b,Qwen3.5-35B-A3B,qwen,Qwen (Alibaba),0.14,1,0.05,262144,81920,2026-02-25,2026-02-25,true,true,true,true,true,https://aimodels.apphelp.net/en/models/qwen-qwen3-5-35b-a3b
 qwen/qwen3.5-397b-a17b,Qwen3.5 397B A17B,qwen,Qwen (Alibaba),0.5,3.6,0.3,262144,235929,2026-02-16,2026-02-16,true,true,true,true,true,https://aimodels.apphelp.net/en/models/qwen-qwen3-5-397b-a17b
-qwen/qwen3.5-9b,Qwen3.5-9B,qwen,Qwen (Alibaba),0.084,0.123,0.075,262144,40960,2026-03-10,2026-03-10,true,true,true,true,true,https://aimodels.apphelp.net/en/models/qwen-qwen3-5-9b
+qwen/qwen3.5-9b,Qwen3.5-9B,qwen,Qwen (Alibaba),0.085,0.125,0.0765,262144,40960,2026-03-10,2026-03-10,true,true,true,true,true,https://aimodels.apphelp.net/en/models/qwen-qwen3-5-9b
 qwen/qwen3.5-flash-02-23,Qwen3.5-Flash,qwen,Qwen (Alibaba),0.065,0.26,,1000000,65536,2026-02-25,2026-02-25,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-5-flash-02-23
 qwen/qwen3.5-plus-02-15,Qwen3.5 Plus 2026-02-15,qwen,Qwen (Alibaba),0.26,1.56,,1000000,65536,2026-02-16,2026-02-16,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-5-plus-02-15
 qwen/qwen3.5-plus-20260420,Qwen3.5 Plus 2026-04-20,qwen,Qwen (Alibaba),0.3,1.8,,1000000,65536,2026-04-27,2026-04-27,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-5-plus-20260420
 qwen/qwen3.6-27b,Qwen3.6 27B,qwen,Qwen (Alibaba),0.249,2.43,0.0946,262144,65536,2026-04-27,2026-04-27,true,true,true,true,true,https://aimodels.apphelp.net/en/models/qwen-qwen3-6-27b
-qwen/qwen3.6-35b-a3b,Qwen3.6 35B A3B,qwen,Qwen (Alibaba),0.12,0.9,0.108,262144,65536,2026-04-27,2026-04-27,true,true,true,true,true,https://aimodels.apphelp.net/en/models/qwen-qwen3-6-35b-a3b
+qwen/qwen3.6-35b-a3b,Qwen3.6 35B A3B,qwen,Qwen (Alibaba),0.117,0.875,0.105,262144,65536,2026-04-27,2026-04-27,true,true,true,true,true,https://aimodels.apphelp.net/en/models/qwen-qwen3-6-35b-a3b
 qwen/qwen3.6-flash,Qwen3.6 Flash,qwen,Qwen (Alibaba),0.1875,1.125,,1000000,65536,2026-04-27,2026-04-27,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-6-flash
 qwen/qwen3.6-plus,Qwen3.6 Plus,qwen,Qwen (Alibaba),0.325,1.95,,1000000,65536,2026-04-02,2026-04-02,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-6-plus
 qwen/qwen3.7-flash,Qwen3.7 Flash,qwen,Qwen (Alibaba),0.03,0.13,0.006,1000000,65536,2026-07-27,2026-07-27,true,true,true,true,false,https://aimodels.apphelp.net/en/models/qwen-qwen3-7-flash

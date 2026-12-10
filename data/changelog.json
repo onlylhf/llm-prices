@@ -37,6 +37,22 @@
    "type": "price",
    "id": "deepseek/deepseek-v4-pro",
    "field": "input",
+   "from": 0.5747,
+   "to": 0.5545
+  },
+  {
+   "date": "2026-12-10",
+   "type": "price",
+   "id": "deepseek/deepseek-v4-pro",
+   "field": "output",
+   "from": 1.5286,
+   "to": 1.5427
+  },
+  {
+   "date": "2026-12-10",
+   "type": "price",
+   "id": "deepseek/deepseek-v4-pro",
+   "field": "input",
    "from": 0.89,
    "to": 0.5747
   },
@@ -285,6 +301,30 @@
    "type": "price",
    "id": "qwen/qwen3.5-9b",
    "field": "input",
+   "from": 0.084,
+   "to": 0.085
+  },
+  {
+   "date": "2026-12-10",
+   "type": "price",
+   "id": "qwen/qwen3.5-9b",
+   "field": "output",
+   "from": 0.123,
+   "to": 0.125
+  },
+  {
+   "date": "2026-12-10",
+   "type": "price",
+   "id": "qwen/qwen3.5-9b",
+   "field": "cacheRead",
+   "from": 0.075,
+   "to": 0.0765
+  },
+  {
+   "date": "2026-12-10",
+   "type": "price",
+   "id": "qwen/qwen3.5-9b",
+   "field": "input",
    "from": 0.085,
    "to": 0.084
   },
@@ -311,6 +351,30 @@
    "field": "cacheRead",
    "from": 0.0249,
    "to": 0.0946
+  },
+  {
+   "date": "2026-12-10",
+   "type": "price",
+   "id": "qwen/qwen3.6-35b-a3b",
+   "field": "input",
+   "from": 0.12,
+   "to": 0.117
+  },
+  {
+   "date": "2026-12-10",
+   "type": "price",
+   "id": "qwen/qwen3.6-35b-a3b",
+   "field": "output",
+   "from": 0.9,
+   "to": 0.875
+  },
+  {
+   "date": "2026-12-10",
+   "type": "price",
+   "id": "qwen/qwen3.6-35b-a3b",
+   "field": "cacheRead",
+   "from": 0.108,
+   "to": 0.105
   },
   {
    "date": "2026-12-10",

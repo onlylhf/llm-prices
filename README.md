@@ -166,6 +166,8 @@ Ranked by a typical 3:1 input:output mix. Full rankings by use case: [cheapest m
 - 2026-12-10 · [DeepSeek V4 Flash 0731](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-0731) output: $0.27 → $0.18 / 1M
 - 2026-12-10 · [DeepSeek V4 Flash 0731](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-0731) cached input: $0.035 → $0.015 / 1M
 - 2026-12-10 · [DeepSeek V4 Flash 0731](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-flash-0731) max output: 944K → 384K
+- 2026-12-10 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) input: $0.575 → $0.554 / 1M
+- 2026-12-10 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) output: $1.53 → $1.54 / 1M
 - 2026-12-10 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) input: $0.89 → $0.575 / 1M
 - 2026-12-10 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) output: $1.51 → $1.53 / 1M
 - 2026-12-10 · [DeepSeek V4 Pro 0423](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-pro) cached input: $0.2 → $0.22 / 1M
@@ -180,9 +182,7 @@ Ranked by a typical 3:1 input:output mix. Full rankings by use case: [cheapest m
 - 2026-12-10 · [Gemma 3 4B](https://aimodels.apphelp.net/en/models/google-gemma-3-4b-it) cached input: $0.02 → — / 1M
 - 2026-12-10 · [Gemma 3 4B](https://aimodels.apphelp.net/en/models/google-gemma-3-4b-it) max output: 118K → 16K
 - 2026-12-10 · [Gemma 4 26B A4B ](https://aimodels.apphelp.net/en/models/google-gemma-4-26b-a4b-it) input: $0.0765 → $0.0446 / 1M
-- 2026-12-10 · [Gemma 4 26B A4B ](https://aimodels.apphelp.net/en/models/google-gemma-4-26b-a4b-it) output: $0.23 → $0.163 / 1M
-- 2026-12-10 · [Gemma 4 26B A4B ](https://aimodels.apphelp.net/en/models/google-gemma-4-26b-a4b-it) cached input: $0.0383 → $0.0125 / 1M
-- … and 200 more in [`data/changelog.json`](data/changelog.json)
+- … and 208 more in [`data/changelog.json`](data/changelog.json)
 <!-- auto:changes:end -->
 
 Subscribe to price changes and new models: [RSS feed](https://aimodels.apphelp.net/feed.xml) or ⭐ star / 👀 watch this repo.
