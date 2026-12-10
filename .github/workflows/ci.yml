@@ -26,5 +26,7 @@ jobs:
       - run: npm run build
       - run: npm test
       - name: Generated files are committed
-        run: git diff --exit-code -- data README.md src/snapshot.generated.ts
+        run: |
+          git diff --exit-code -- data README.md src/snapshot.generated.ts badges
+          test -z "$(git status --porcelain -- badges)"
       - run: npm pack --dry-run
