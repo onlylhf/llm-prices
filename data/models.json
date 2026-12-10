@@ -1,6 +1,6 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "models": [
   {
    "id": "google/gemini-nano-banana-3",
@@ -40,9 +40,9 @@
    "released": "2026-12-04",
    "context": 1048576,
    "maxOutput": 65536,
-   "input": 0.06,
-   "output": 0.36,
-   "cacheRead": 0.003,
+   "input": 0.024,
+   "output": 0.144,
+   "cacheRead": 0.0012,
    "image": null,
    "inputModalities": [
     "text",
@@ -968,10 +968,10 @@
    "providerName": "DeepSeek",
    "released": "2026-10-17",
    "context": 1048576,
-   "maxOutput": 384000,
-   "input": 0.02,
-   "output": 0.2,
-   "cacheRead": 0.001,
+   "maxOutput": 943718,
+   "input": 0.045,
+   "output": 0.25,
+   "cacheRead": 0.0025,
    "image": null,
    "inputModalities": [
     "text",
@@ -1980,7 +1980,8 @@
    "openWeights": true,
    "intelligenceIndex": null,
    "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
-   "firstSeen": "2026-08-28"
+   "firstSeen": "2026-08-28",
+   "retired": "2026-12-10"
   },
   {
    "id": "qwen/qwen3.8-flash",
@@ -2304,9 +2305,9 @@
    "released": "2026-08-12",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.3,
+   "input": 0.1294,
    "output": 4.4,
-   "cacheRead": 0.3,
+   "cacheRead": 0.13,
    "image": null,
    "inputModalities": [
     "text"
@@ -2386,10 +2387,10 @@
    "providerName": "NVIDIA",
    "released": "2026-08-11",
    "context": 1048576,
-   "maxOutput": 32768,
-   "input": 0.06,
-   "output": 0.16,
-   "cacheRead": 0.03,
+   "maxOutput": 235929,
+   "input": 0.025,
+   "output": 0.1,
+   "cacheRead": 0.005,
    "image": null,
    "inputModalities": [
     "text"
@@ -2471,10 +2472,10 @@
    "providerName": "DeepSeek",
    "released": "2026-07-31",
    "context": 1048576,
-   "maxOutput": 943718,
-   "input": 0.0458,
-   "output": 0.27,
-   "cacheRead": 0.035,
+   "maxOutput": 384000,
+   "input": 0.06,
+   "output": 0.18,
+   "cacheRead": 0.015,
    "image": null,
    "inputModalities": [
     "text"
@@ -3108,9 +3109,9 @@
    "released": "2026-06-04",
    "context": 262144,
    "maxOutput": 235929,
-   "input": 0.6,
-   "output": 2.4,
-   "cacheRead": 0.12,
+   "input": 0.3,
+   "output": 1.2,
+   "cacheRead": 0.06,
    "image": null,
    "inputModalities": [
     "text"
@@ -3486,7 +3487,7 @@
    "maxOutput": 65536,
    "input": 0.249,
    "output": 2.43,
-   "cacheRead": 0.0249,
+   "cacheRead": 0.0946,
    "image": null,
    "inputModalities": [
     "text",
@@ -3512,10 +3513,10 @@
    "providerName": "Qwen (Alibaba)",
    "released": "2026-04-27",
    "context": 262144,
-   "maxOutput": 235929,
-   "input": 0.1,
+   "maxOutput": 65536,
+   "input": 0.12,
    "output": 0.9,
-   "cacheRead": 0.05,
+   "cacheRead": 0.108,
    "image": null,
    "inputModalities": [
     "text",
@@ -3598,9 +3599,9 @@
    "released": "2026-04-24",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.89,
-   "output": 1.5069,
-   "cacheRead": 0.2,
+   "input": 0.5747,
+   "output": 1.5286,
+   "cacheRead": 0.22,
    "image": null,
    "inputModalities": [
     "text"
@@ -3801,9 +3802,9 @@
    "released": "2026-04-07",
    "context": 204800,
    "maxOutput": 131072,
-   "input": 1.4,
-   "output": 4.4,
-   "cacheRead": 0.26,
+   "input": 0.9394,
+   "output": 2.9524,
+   "cacheRead": 0.1745,
    "image": null,
    "inputModalities": [
     "text"
@@ -3828,9 +3829,9 @@
    "released": "2026-04-03",
    "context": 262144,
    "maxOutput": 235929,
-   "input": 0.0765,
-   "output": 0.2295,
-   "cacheRead": 0.0383,
+   "input": 0.0446,
+   "output": 0.1634,
+   "cacheRead": 0.0125,
    "image": null,
    "inputModalities": [
     "image",
@@ -3856,10 +3857,10 @@
    "providerName": "Google",
    "released": "2026-04-02",
    "context": 262144,
-   "maxOutput": 16384,
-   "input": 0.2,
-   "output": 0.4,
-   "cacheRead": null,
+   "maxOutput": 65024,
+   "input": 0.1,
+   "output": 0.34,
+   "cacheRead": 0.1,
    "image": null,
    "inputModalities": [
     "image",
@@ -4198,9 +4199,9 @@
    "released": "2026-03-10",
    "context": 262144,
    "maxOutput": 40960,
-   "input": 0.085,
-   "output": 0.125,
-   "cacheRead": 0.0765,
+   "input": 0.084,
+   "output": 0.123,
+   "cacheRead": 0.075,
    "image": null,
    "inputModalities": [
     "text",
@@ -6503,10 +6504,10 @@
    "providerName": "Qwen (Alibaba)",
    "released": "2025-07-21",
    "context": 262144,
-   "maxOutput": 117964,
-   "input": 0.14,
-   "output": 0.8,
-   "cacheRead": 0.05,
+   "maxOutput": 16384,
+   "input": 0.09,
+   "output": 0.55,
+   "cacheRead": null,
    "image": null,
    "inputModalities": [
     "text"
@@ -7157,10 +7158,10 @@
    "providerName": "Google",
    "released": "2025-03-13",
    "context": 131072,
-   "maxOutput": 117964,
-   "input": 0.04,
-   "output": 0.05,
-   "cacheRead": 0.02,
+   "maxOutput": 16384,
+   "input": 0.05,
+   "output": 0.1,
+   "cacheRead": null,
    "image": null,
    "inputModalities": [
     "text",
