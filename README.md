@@ -187,6 +187,37 @@ Ranked by a typical 3:1 input:output mix. Full rankings by use case: [cheapest m
 
 Subscribe to price changes and new models: [RSS feed](https://aimodels.apphelp.net/feed.xml) or ⭐ star / 👀 watch this repo.
 
+## Price badges
+
+The SVGs live in this repo's `badges/` folder and are regenerated daily with the data.
+
+<!-- auto:live-badges:start -->
+| Model | Price | Context |
+|---|---|---|
+| [GPT-6.2 Astra](https://aimodels.apphelp.net/en/models/gpt-6-2-astra) | [![GPT-6.2 Astra API price](badges/gpt-6-2-astra.svg)](https://aimodels.apphelp.net/en/models/gpt-6-2-astra) | [![GPT-6.2 Astra context window](badges/gpt-6-2-astra-context.svg)](https://aimodels.apphelp.net/en/models/gpt-6-2-astra) |
+| [Claude Fable 5.2](https://aimodels.apphelp.net/en/models/anthropic-claude-fable-5-2) | [![Claude Fable 5.2 API price](badges/anthropic-claude-fable-5-2.svg)](https://aimodels.apphelp.net/en/models/anthropic-claude-fable-5-2) | [![Claude Fable 5.2 context window](badges/anthropic-claude-fable-5-2-context.svg)](https://aimodels.apphelp.net/en/models/anthropic-claude-fable-5-2) |
+| [Nano Banana 3](https://aimodels.apphelp.net/en/models/google-gemini-nano-banana-3) | [![Nano Banana 3 API price](badges/google-gemini-nano-banana-3.svg)](https://aimodels.apphelp.net/en/models/google-gemini-nano-banana-3) | [![Nano Banana 3 context window](badges/google-gemini-nano-banana-3-context.svg)](https://aimodels.apphelp.net/en/models/google-gemini-nano-banana-3) |
+| [Grok 4.7](https://aimodels.apphelp.net/en/models/x-ai-grok-4-7) | [![Grok 4.7 API price](badges/x-ai-grok-4-7.svg)](https://aimodels.apphelp.net/en/models/x-ai-grok-4-7) | [![Grok 4.7 context window](badges/x-ai-grok-4-7-context.svg)](https://aimodels.apphelp.net/en/models/x-ai-grok-4-7) |
+| [DeepSeek V4.1 Flash 1017](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) | [![DeepSeek V4.1 Flash 1017 API price](badges/deepseek-deepseek-v4-1-flash-1017.svg)](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) | [![DeepSeek V4.1 Flash 1017 context window](badges/deepseek-deepseek-v4-1-flash-1017-context.svg)](https://aimodels.apphelp.net/en/models/deepseek-deepseek-v4-1-flash-1017) |
+| [Qwen4 35B A3B](https://aimodels.apphelp.net/en/models/qwen-qwen4-35b-a3b) | [![Qwen4 35B A3B API price](badges/qwen-qwen4-35b-a3b.svg)](https://aimodels.apphelp.net/en/models/qwen-qwen4-35b-a3b) | [![Qwen4 35B A3B context window](badges/qwen-qwen4-35b-a3b-context.svg)](https://aimodels.apphelp.net/en/models/qwen-qwen4-35b-a3b) |
+<!-- auto:live-badges:end -->
+
+### Embed a badge elsewhere
+
+Use the model's `<slug>` — the file name in `badges/`, same as its `aimodels.apphelp.net/en/models/<slug>` page:
+
+```markdown
+[![Price](https://raw.githubusercontent.com/onlylhf/llm-prices/main/badges/<slug>.svg)](https://aimodels.apphelp.net/en/models/<slug>)
+[![Context window](https://raw.githubusercontent.com/onlylhf/llm-prices/main/badges/<slug>-context.svg)](https://aimodels.apphelp.net/en/models/<slug>)
+```
+
+```html
+<a href="https://aimodels.apphelp.net/en/models/<slug>"><img alt="price" src="https://raw.githubusercontent.com/onlylhf/llm-prices/main/badges/<slug>.svg"></a>
+<a href="https://aimodels.apphelp.net/en/models/<slug>"><img alt="context window" src="https://raw.githubusercontent.com/onlylhf/llm-prices/main/badges/<slug>-context.svg"></a>
+```
+
+Badges update when the data updates (daily); note that `raw.githubusercontent.com` may cache for a few minutes.
+
 ## API
 
 | Function | Returns |

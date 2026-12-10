@@ -5,9 +5,10 @@
 //   README.md                     tables between <!-- auto:* --> markers
 // Deterministic: running it twice produces no diff.
 
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { badgeFile, modelBadge } from "./badge.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const HUB = "https://aimodels.apphelp.net";
@@ -51,8 +52,42 @@ export function tokens(n) {
 }
 
 const POPULAR_PROVIDERS = ["openai", "anthropic", "google", "x-ai", "deepseek", "qwen", "mistralai", "meta-llama", "moonshotai", "z-ai"];
+const LIVE_PROVIDERS = ["openai", "anthropic", "google", "x-ai", "deepseek", "qwen"];
 const byNewest = (a, b) => (b.released ?? "").localeCompare(a.released ?? "") || a.id.localeCompare(b.id);
 const link = (m) => `[${m.name.replace(/\|/g, "\\|")}](${hubUrl(m)})`;
+const escapeName = (name) => name.replace(/\|/g, "\\|").replace(/\]/g, "\\]");
+
+export function liveBadges(active) {
+  const rows = [];
+  for (const p of LIVE_PROVIDERS) {
+    const m = active.filter((x) => x.provider === p).sort(byNewest)[0];
+    if (!m) continue;
+    const name = escapeName(m.name);
+    const price = `[![${name} API price](badges/${m.slug}.svg)](${hubUrl(m)})`;
+    const context = `[![${name} context window](badges/${m.slug}-context.svg)](${hubUrl(m)})`;
+    rows.push(`| [${name}](${hubUrl(m)}) | ${price} | ${context} |`);
+  }
+  return ["| Model | Price | Context |", "|---|---|---|", ...rows].join("\n");
+}
+
+export function generateBadges(models) {
+  const dir = path.join(ROOT, "badges");
+  mkdirSync(dir, { recursive: true });
+  const expected = new Set();
+  for (const m of models) {
+    for (const variant of ["price", "context"]) {
+      const rel = badgeFile(m, variant);
+      expected.add(rel);
+      writeFileSync(path.join(ROOT, rel), `${modelBadge(m, variant)}\n`);
+    }
+  }
+  if (existsSync(dir)) {
+    for (const f of readdirSync(dir)) {
+      if (f.endsWith(".svg") && !expected.has(`badges/${f}`)) unlinkSync(path.join(dir, f));
+    }
+  }
+  return expected.size;
+}
 
 function popularTable(active) {
   const rows = [];
@@ -115,6 +150,8 @@ export function generate() {
   writeFileSync(path.join(ROOT, "data/models.csv"), toCsv(active));
   writeFileSync(path.join(ROOT, "src/snapshot.generated.ts"), snapshotSource(file));
 
+  const badges = generateBadges(file.models);
+
   const readmePath = path.join(ROOT, "README.md");
   let readme = readFileSync(readmePath, "utf8");
   const providers = new Set(active.map((m) => m.provider)).size;
@@ -122,12 +159,13 @@ export function generate() {
   readme = replaceBlock(readme, "badges", `[![models](https://img.shields.io/badge/models-${active.length}-blue)](data/models.json) [![updated](https://img.shields.io/badge/data-${file.updated.replace(/-/g, "--")}-brightgreen)](data/changelog.json)`);
   readme = replaceBlock(readme, "popular", popularTable(active));
   readme = replaceBlock(readme, "cheapest", cheapestTable(active));
+  readme = replaceBlock(readme, "live-badges", liveBadges(active));
   readme = replaceBlock(readme, "changes", changesList(events, byId));
   writeFileSync(readmePath, readme);
-  return { active: active.length, providers };
+  return { active: active.length, providers, badges };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const r = generate();
-  console.log(`generated: ${r.active} active models, ${r.providers} providers`);
+  console.log(`generated: ${r.active} active models, ${r.providers} providers, ${r.badges} badges`);
 }
