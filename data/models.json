@@ -1,7 +1,37 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "models": [
+  {
+   "id": "openai/gpt-6.3-astra",
+   "slug": "gpt-6-3-astra",
+   "name": "GPT-6.3 Astra",
+   "provider": "openai",
+   "providerName": "OpenAI",
+   "released": "2026-12-11",
+   "context": 1050000,
+   "maxOutput": 128000,
+   "input": 8,
+   "output": 40,
+   "cacheRead": 0.4,
+   "image": null,
+   "inputModalities": [
+    "file",
+    "image",
+    "text",
+    "audio"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "reasoning": true,
+   "tools": true,
+   "structuredOutputs": true,
+   "openWeights": false,
+   "intelligenceIndex": 64,
+   "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+   "firstSeen": "2026-12-12"
+  },
   {
    "id": "google/gemini-nano-banana-3",
    "slug": "google-gemini-nano-banana-3",
@@ -1728,10 +1758,10 @@
    "providerName": "DeepSeek",
    "released": "2026-09-10",
    "context": 1048576,
-   "maxOutput": 393216,
-   "input": 0.0498,
-   "output": 0.1992,
-   "cacheRead": 0.001,
+   "maxOutput": 943718,
+   "input": 0.05,
+   "output": 0.48,
+   "cacheRead": 0.018,
    "image": null,
    "inputModalities": [
     "text",
@@ -1992,9 +2022,9 @@
    "released": "2026-08-26",
    "context": 1000000,
    "maxOutput": 131072,
-   "input": 0.113,
-   "output": 0.382,
-   "cacheRead": 0.014,
+   "input": 0.15,
+   "output": 0.47,
+   "cacheRead": 0.016,
    "image": null,
    "inputModalities": [
     "text",
@@ -2021,8 +2051,8 @@
    "released": "2026-08-26",
    "context": 1048576,
    "maxOutput": 131072,
-   "input": 0.105,
-   "output": 0.34,
+   "input": 0.074,
+   "output": 0.24,
    "cacheRead": 0.02,
    "image": null,
    "inputModalities": [
@@ -2215,10 +2245,10 @@
    "providerName": "Qwen (Alibaba)",
    "released": "2026-08-14",
    "context": 1024000,
-   "maxOutput": 235929,
-   "input": 0.06,
-   "output": 1.96,
-   "cacheRead": 0.059,
+   "maxOutput": 65536,
+   "input": 0.04,
+   "output": 1.35,
+   "cacheRead": 0.018,
    "image": null,
    "inputModalities": [
     "text",
@@ -2387,10 +2417,10 @@
    "providerName": "NVIDIA",
    "released": "2026-08-11",
    "context": 1048576,
-   "maxOutput": 235929,
-   "input": 0.025,
-   "output": 0.1,
-   "cacheRead": 0.005,
+   "maxOutput": 943718,
+   "input": 0.05,
+   "output": 0.16,
+   "cacheRead": 0.01,
    "image": null,
    "inputModalities": [
     "text"
@@ -2898,7 +2928,8 @@
    "openWeights": true,
    "intelligenceIndex": null,
    "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
-   "firstSeen": "2026-07-06"
+   "firstSeen": "2026-07-06",
+   "retired": "2026-12-12"
   },
   {
    "id": "anthropic/claude-sonnet-5",
@@ -3514,9 +3545,9 @@
    "released": "2026-04-27",
    "context": 262144,
    "maxOutput": 65536,
-   "input": 0.12,
-   "output": 0.9,
-   "cacheRead": 0.108,
+   "input": 0.116,
+   "output": 0.872,
+   "cacheRead": 0.105,
    "image": null,
    "inputModalities": [
     "text",
@@ -3599,9 +3630,9 @@
    "released": "2026-04-24",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.5325,
+   "input": 0.4007,
    "output": 1.558,
-   "cacheRead": 0.22,
+   "cacheRead": 0.23,
    "image": null,
    "inputModalities": [
     "text"
@@ -3745,9 +3776,9 @@
    "released": "2026-04-20",
    "context": 262144,
    "maxOutput": 235929,
-   "input": 0.95,
-   "output": 4,
-   "cacheRead": 0.16,
+   "input": 0.65,
+   "output": 3.41,
+   "cacheRead": 0.15,
    "image": null,
    "inputModalities": [
     "text",
@@ -3829,9 +3860,9 @@
    "released": "2026-04-03",
    "context": 262144,
    "maxOutput": 235929,
-   "input": 0.0329,
-   "output": 0.1206,
-   "cacheRead": 0.0092,
+   "input": 0.0675,
+   "output": 0.2025,
+   "cacheRead": 0.0338,
    "image": null,
    "inputModalities": [
     "image",
@@ -4199,9 +4230,9 @@
    "released": "2026-03-10",
    "context": 262144,
    "maxOutput": 40960,
-   "input": 0.085,
-   "output": 0.125,
-   "cacheRead": 0.0765,
+   "input": 0.083,
+   "output": 0.122,
+   "cacheRead": 0.075,
    "image": null,
    "inputModalities": [
     "text",
@@ -5683,7 +5714,8 @@
    "openWeights": false,
    "intelligenceIndex": null,
    "description": "GPT-5 Image combines OpenAI's GPT-5 model with state-of-the-art image generation capabilities. It offers major improvements in reasoning, code quality, and user experience while incorporating GPT Image 1's superior instruction following,...",
-   "firstSeen": "2025-10-14"
+   "firstSeen": "2025-10-14",
+   "retired": "2026-12-12"
   },
   {
    "id": "qwen/qwen3-vl-8b-instruct",
@@ -5769,7 +5801,8 @@
    "openWeights": false,
    "intelligenceIndex": null,
    "description": "GPT-5 Pro is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and...",
-   "firstSeen": "2025-10-06"
+   "firstSeen": "2025-10-06",
+   "retired": "2026-12-12"
   },
   {
    "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -6141,10 +6174,10 @@
    "providerName": "OpenAI",
    "released": "2025-08-07",
    "context": 400000,
-   "maxOutput": 128000,
+   "maxOutput": 360000,
    "input": 0.25,
    "output": 2,
-   "cacheRead": 0.025,
+   "cacheRead": 0.03,
    "image": null,
    "inputModalities": [
     "text",
@@ -6170,10 +6203,10 @@
    "providerName": "OpenAI",
    "released": "2025-08-07",
    "context": 400000,
-   "maxOutput": 128000,
+   "maxOutput": 360000,
    "input": 0.05,
    "output": 0.4,
-   "cacheRead": 0.005,
+   "cacheRead": 0.01,
    "image": null,
    "inputModalities": [
     "text",
@@ -6670,7 +6703,8 @@
    "openWeights": false,
    "intelligenceIndex": null,
    "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently...",
-   "firstSeen": "2025-06-10"
+   "firstSeen": "2025-06-10",
+   "retired": "2026-12-12"
   },
   {
    "id": "google/gemini-2.5-pro-preview",
@@ -6895,7 +6929,8 @@
    "openWeights": false,
    "intelligenceIndex": null,
    "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following....",
-   "firstSeen": "2025-04-16"
+   "firstSeen": "2025-04-16",
+   "retired": "2026-12-12"
   },
   {
    "id": "openai/gpt-4.1",
