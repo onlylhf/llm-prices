@@ -1,7 +1,63 @@
 {
  "source": "https://openrouter.ai/api/v1/models",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "models": [
+  {
+   "id": "mistralai/mistral-5-flash",
+   "slug": "mistralai-mistral-5-flash",
+   "name": "Mistral 5 Flash",
+   "provider": "mistralai",
+   "providerName": "Mistral AI",
+   "released": "2026-12-17",
+   "context": 1048576,
+   "maxOutput": 262144,
+   "input": 0.105,
+   "output": 0.3,
+   "cacheRead": 0.0125,
+   "image": null,
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "reasoning": true,
+   "tools": true,
+   "structuredOutputs": true,
+   "openWeights": false,
+   "intelligenceIndex": 40,
+   "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "slug": "mistralai-mistral-5-nano",
+   "name": "Mistral 5 Nano",
+   "provider": "mistralai",
+   "providerName": "Mistral AI",
+   "released": "2026-12-17",
+   "context": 1048576,
+   "maxOutput": 262144,
+   "input": 0.0525,
+   "output": 0.15,
+   "cacheRead": 0.0062,
+   "image": null,
+   "inputModalities": [
+    "text",
+    "image"
+   ],
+   "outputModalities": [
+    "text"
+   ],
+   "reasoning": true,
+   "tools": true,
+   "structuredOutputs": true,
+   "openWeights": false,
+   "intelligenceIndex": 36,
+   "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+   "firstSeen": "2026-12-18"
+  },
   {
    "id": "qwen/qwen3.8-flash-next",
    "slug": "qwen-qwen3-8-flash-next",
@@ -29,7 +85,8 @@
    "openWeights": true,
    "intelligenceIndex": null,
    "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
-   "firstSeen": "2026-12-16"
+   "firstSeen": "2026-12-16",
+   "retired": "2026-12-18"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -158,9 +215,9 @@
    "released": "2026-12-04",
    "context": 1048576,
    "maxOutput": 65536,
-   "input": 0.024,
-   "output": 0.144,
-   "cacheRead": 0.0012,
+   "input": 0.02,
+   "output": 0.15,
+   "cacheRead": null,
    "image": null,
    "inputModalities": [
     "text",
@@ -185,7 +242,7 @@
    "provider": "minimax",
    "providerName": "MiniMax",
    "released": "2026-12-03",
-   "context": 1000000,
+   "context": 1048576,
    "maxOutput": 524288,
    "input": 0.8,
    "output": 3.1,
@@ -1029,9 +1086,9 @@
    "released": "2026-10-23",
    "context": 1048576,
    "maxOutput": 693000,
-   "input": 0.21,
+   "input": 0.207,
    "output": 8.1,
-   "cacheRead": 0.18,
+   "cacheRead": 0.155,
    "image": null,
    "inputModalities": [
     "text",
@@ -1087,9 +1144,9 @@
    "released": "2026-10-17",
    "context": 1048576,
    "maxOutput": 943718,
-   "input": 0.045,
-   "output": 0.25,
-   "cacheRead": 0.0025,
+   "input": 0.1,
+   "output": 0.4,
+   "cacheRead": 0.002,
    "image": null,
    "inputModalities": [
     "text",
@@ -2042,7 +2099,8 @@
    "openWeights": false,
    "intelligenceIndex": null,
    "description": "Muse Spark 1.3 Contributor is the cost-efficient contributor tier of Meta’s multimodal reasoning model for experimentation, learning, and early-stage agentic, multi-agent, and coding workflows. It is designed to track information...",
-   "firstSeen": "2026-09-02"
+   "firstSeen": "2026-09-02",
+   "retired": "2026-12-18"
   },
   {
    "id": "anthropic/claude-fable-5.1",
@@ -2215,7 +2273,8 @@
    "openWeights": false,
    "intelligenceIndex": null,
    "description": "Muse Spark 1.2 contributor tier is a reasoning model from Meta designed for developers who want to start building at an even lower cost. It’s meaningfully cheaper than Muse Spark...",
-   "firstSeen": "2026-08-21"
+   "firstSeen": "2026-08-21",
+   "retired": "2026-12-18"
   },
   {
    "id": "tencent/hy-mt2-1.8b",
@@ -2333,10 +2392,10 @@
    "providerName": "Qwen (Alibaba)",
    "released": "2026-08-14",
    "context": 1024000,
-   "maxOutput": 131072,
-   "input": 0.035,
-   "output": 1.5,
-   "cacheRead": 0.0175,
+   "maxOutput": 900000,
+   "input": 0.45,
+   "output": 3,
+   "cacheRead": 0.1,
    "image": null,
    "inputModalities": [
     "text",
@@ -3227,10 +3286,10 @@
    "providerName": "NVIDIA",
    "released": "2026-06-04",
    "context": 262144,
-   "maxOutput": 16384,
-   "input": 0.5,
-   "output": 2.2,
-   "cacheRead": 0.1,
+   "maxOutput": 235929,
+   "input": 0.3,
+   "output": 1.2,
+   "cacheRead": 0.06,
    "image": null,
    "inputModalities": [
     "text"
@@ -3633,9 +3692,9 @@
    "released": "2026-04-27",
    "context": 262144,
    "maxOutput": 65536,
-   "input": 0.12,
-   "output": 0.9,
-   "cacheRead": 0.108,
+   "input": 0.117,
+   "output": 0.878,
+   "cacheRead": 0.105,
    "image": null,
    "inputModalities": [
     "text",
@@ -3718,9 +3777,9 @@
    "released": "2026-04-24",
    "context": 1048576,
    "maxOutput": 393216,
-   "input": 0.6119,
-   "output": 1.5086,
-   "cacheRead": 0.22,
+   "input": 0.8882,
+   "output": 1.5082,
+   "cacheRead": 0.2,
    "image": null,
    "inputModalities": [
     "text"
@@ -3921,9 +3980,9 @@
    "released": "2026-04-07",
    "context": 204800,
    "maxOutput": 131072,
-   "input": 0.9394,
-   "output": 2.9524,
-   "cacheRead": 0.1745,
+   "input": 1.4,
+   "output": 4.4,
+   "cacheRead": 0.26,
    "image": null,
    "inputModalities": [
     "text"
@@ -4318,9 +4377,9 @@
    "released": "2026-03-10",
    "context": 262144,
    "maxOutput": 40960,
-   "input": 0.085,
-   "output": 0.125,
-   "cacheRead": 0.0765,
+   "input": 0.076,
+   "output": 0.112,
+   "cacheRead": 0.068,
    "image": null,
    "inputModalities": [
     "text",
@@ -5039,9 +5098,9 @@
    "released": "2025-12-22",
    "context": 202752,
    "maxOutput": 131072,
-   "input": 0.4,
-   "output": 1.75,
-   "cacheRead": 0.08,
+   "input": 0.6,
+   "output": 2.2,
+   "cacheRead": 0.11,
    "image": null,
    "inputModalities": [
     "text"
@@ -5410,10 +5469,10 @@
    "providerName": "DeepSeek",
    "released": "2025-12-01",
    "context": 163840,
-   "maxOutput": 65536,
-   "input": 0.28,
-   "output": 0.42,
-   "cacheRead": 0.028,
+   "maxOutput": 147456,
+   "input": 0.26,
+   "output": 0.38,
+   "cacheRead": 0.13,
    "image": null,
    "inputModalities": [
     "text"
@@ -7586,9 +7645,9 @@
    "providerName": "DeepSeek",
    "released": "2024-12-26",
    "context": 163840,
-   "maxOutput": 16000,
-   "input": 0.2574,
-   "output": 1.0287,
+   "maxOutput": 16384,
+   "input": 0.32,
+   "output": 0.89,
    "cacheRead": null,
    "image": null,
    "inputModalities": [
