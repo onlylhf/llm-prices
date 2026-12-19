@@ -1,6 +1,514 @@
 {
  "events": [
   {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "amazon/ergo-1.0",
+   "field": "input",
+   "from": 1,
+   "to": 0.78
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "amazon/ergo-1.0",
+   "field": "output",
+   "from": 3,
+   "to": 2.34
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "amazon/ergo-1.0",
+   "field": "cacheRead",
+   "from": 0.03,
+   "to": 0.0257
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "deepseek/deepseek-v4-pro",
+   "field": "input",
+   "from": 0.8882,
+   "to": 0.8812
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "field": "input",
+   "from": 1.32,
+   "to": 0.66
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "field": "output",
+   "from": 3.96,
+   "to": 1.98
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "field": "cacheRead",
+   "from": 0.044,
+   "to": 0.022
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "field": "output",
+   "from": 0.46,
+   "to": 0.6
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "field": "cacheRead",
+   "from": 0.009,
+   "to": 0.0165
+  },
+  {
+   "date": "2026-12-19",
+   "type": "spec",
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "field": "maxOutput",
+   "from": 393216,
+   "to": 943718
+  },
+  {
+   "date": "2026-12-19",
+   "type": "added",
+   "id": "google/gemini-helium"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "google/gemma-3-27b-it",
+   "field": "output",
+   "from": 0.16,
+   "to": 0.45
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "google/gemma-3-27b-it",
+   "field": "cacheRead",
+   "from": null,
+   "to": 0.04
+  },
+  {
+   "date": "2026-12-19",
+   "type": "spec",
+   "id": "google/gemma-3-27b-it",
+   "field": "maxOutput",
+   "from": 16384,
+   "to": 117964
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "google/gemma-4-26b-a4b-it",
+   "field": "input",
+   "from": 0.0765,
+   "to": 0.0563
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "google/gemma-4-26b-a4b-it",
+   "field": "output",
+   "from": 0.2295,
+   "to": 0.1688
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "google/gemma-4-26b-a4b-it",
+   "field": "cacheRead",
+   "from": 0.0383,
+   "to": 0.0281
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "meta/muse-glimmer-30b",
+   "field": "input",
+   "from": 0.13,
+   "to": 0.3
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "meta/muse-glimmer-30b",
+   "field": "output",
+   "from": 0.9,
+   "to": 1.2
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "meta/muse-glimmer-30b",
+   "field": "cacheRead",
+   "from": 0.02,
+   "to": 0.04
+  },
+  {
+   "date": "2026-12-19",
+   "type": "spec",
+   "id": "meta/muse-glimmer-30b",
+   "field": "maxOutput",
+   "from": 117964,
+   "to": 16384
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "mistralai/mistral-5-flash",
+   "field": "input",
+   "from": 0.105,
+   "to": 0.084
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "mistralai/mistral-5-flash",
+   "field": "output",
+   "from": 0.3,
+   "to": 0.24
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "mistralai/mistral-5-flash",
+   "field": "cacheRead",
+   "from": 0.0125,
+   "to": 0.01
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "mistralai/mistral-5-nano",
+   "field": "input",
+   "from": 0.0525,
+   "to": 0.042
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "mistralai/mistral-5-nano",
+   "field": "output",
+   "from": 0.15,
+   "to": 0.12
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "mistralai/mistral-5-nano",
+   "field": "cacheRead",
+   "from": 0.0062,
+   "to": 0.005
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "moonshotai/kimi-k3.1-pro",
+   "field": "input",
+   "from": 0.207,
+   "to": 1.35
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "moonshotai/kimi-k3.1-pro",
+   "field": "output",
+   "from": 8.1,
+   "to": 6.75
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "moonshotai/kimi-k3.1-pro",
+   "field": "cacheRead",
+   "from": 0.155,
+   "to": 0.135
+  },
+  {
+   "date": "2026-12-19",
+   "type": "spec",
+   "id": "moonshotai/kimi-k3.1-pro",
+   "field": "maxOutput",
+   "from": 693000,
+   "to": 943718
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "nvidia/nemotron-3.5-lightning",
+   "field": "input",
+   "from": 0.03,
+   "to": 0.02
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "nvidia/nemotron-3.5-lightning",
+   "field": "output",
+   "from": 0.15,
+   "to": 0.096
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "nvidia/nemotron-3.5-lightning",
+   "field": "cacheRead",
+   "from": 0.006,
+   "to": 0.01
+  },
+  {
+   "date": "2026-12-19",
+   "type": "spec",
+   "id": "nvidia/nemotron-3.5-lightning",
+   "field": "context",
+   "from": 1048576,
+   "to": 262144
+  },
+  {
+   "date": "2026-12-19",
+   "type": "spec",
+   "id": "nvidia/nemotron-3.5-lightning",
+   "field": "maxOutput",
+   "from": 943718,
+   "to": 65536
+  },
+  {
+   "date": "2026-12-19",
+   "type": "spec",
+   "id": "qwen/qwen3-vl-235b-a22b-instruct",
+   "field": "maxOutput",
+   "from": 32768,
+   "to": 235929
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "qwen/qwen3.5-9b",
+   "field": "input",
+   "from": 0.076,
+   "to": 0.085
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "qwen/qwen3.5-9b",
+   "field": "output",
+   "from": 0.112,
+   "to": 0.125
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "qwen/qwen3.5-9b",
+   "field": "cacheRead",
+   "from": 0.068,
+   "to": 0.0765
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "qwen/qwen3.6-27b",
+   "field": "input",
+   "from": 0.32,
+   "to": 0.45
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "qwen/qwen3.6-27b",
+   "field": "cacheRead",
+   "from": null,
+   "to": 0.1
+  },
+  {
+   "date": "2026-12-19",
+   "type": "spec",
+   "id": "qwen/qwen3.6-27b",
+   "field": "maxOutput",
+   "from": 81920,
+   "to": 32768
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "qwen/qwen3.8-27b",
+   "field": "input",
+   "from": 0.45,
+   "to": 0.06
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "qwen/qwen3.8-27b",
+   "field": "output",
+   "from": 3,
+   "to": 1.96
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "qwen/qwen3.8-27b",
+   "field": "cacheRead",
+   "from": 0.1,
+   "to": 0.059
+  },
+  {
+   "date": "2026-12-19",
+   "type": "spec",
+   "id": "qwen/qwen3.8-27b",
+   "field": "maxOutput",
+   "from": 900000,
+   "to": 235929
+  },
+  {
+   "date": "2026-12-19",
+   "type": "retired",
+   "id": "z-ai/glm-4.5"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "retired",
+   "id": "z-ai/glm-4.5v"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "z-ai/glm-4.7",
+   "field": "input",
+   "from": 0.6,
+   "to": 0.4
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "z-ai/glm-4.7",
+   "field": "output",
+   "from": 2.2,
+   "to": 1.75
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "z-ai/glm-4.7",
+   "field": "cacheRead",
+   "from": 0.11,
+   "to": 0.08
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "z-ai/glm-5",
+   "field": "input",
+   "from": 1,
+   "to": 0.6
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "z-ai/glm-5",
+   "field": "output",
+   "from": 3.2,
+   "to": 1.92
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "z-ai/glm-5",
+   "field": "cacheRead",
+   "from": 0.2,
+   "to": 0.12
+  },
+  {
+   "date": "2026-12-19",
+   "type": "spec",
+   "id": "z-ai/glm-5",
+   "field": "maxOutput",
+   "from": 131072,
+   "to": 128000
+  },
+  {
+   "date": "2026-12-19",
+   "type": "retired",
+   "id": "z-ai/glm-5-turbo"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "z-ai/glm-5.1",
+   "field": "input",
+   "from": 1.4,
+   "to": 0.94
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "z-ai/glm-5.1",
+   "field": "output",
+   "from": 4.4,
+   "to": 2.95
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "z-ai/glm-5.1",
+   "field": "cacheRead",
+   "from": 0.26,
+   "to": 0.1701
+  },
+  {
+   "date": "2026-12-19",
+   "type": "spec",
+   "id": "z-ai/glm-5.1",
+   "field": "maxOutput",
+   "from": 131072,
+   "to": 65535
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "z-ai/glm-5.3-flash",
+   "field": "input",
+   "from": 0.074,
+   "to": 0.042
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "z-ai/glm-5.3-flash",
+   "field": "output",
+   "from": 0.24,
+   "to": 0.184
+  },
+  {
+   "date": "2026-12-19",
+   "type": "price",
+   "id": "z-ai/glm-5.3-flash",
+   "field": "cacheRead",
+   "from": 0.02,
+   "to": 0.041
+  },
+  {
+   "date": "2026-12-19",
+   "type": "spec",
+   "id": "z-ai/glm-5.3-flash",
+   "field": "maxOutput",
+   "from": 131072,
+   "to": 943718
+  },
+  {
    "date": "2026-12-18",
    "type": "price",
    "id": "deepseek/deepseek-chat",
